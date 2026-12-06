@@ -37,6 +37,7 @@ Turn these on in **Template Settings** of the template:
 | **Share Label in Template Mode** | Its **Label** and **Hover Label**, and its whole label style: **Label Alignment**, **Label Scale**, **Label Base Color**, **Label Hover Color**, **Label Shadow** and **Underline Label On Hover**. |
 | **Share X-Position in Template Mode** and **Share Y-Position in Template Mode** | Its position. Vanilla buttons only move once their **Anchor Point** is something other than **Vanilla (Original)**. |
 | **Share Opacity in Template Mode** | Its opacity. |
+| **Share Visibility in Template Mode** | Its visibility. The buttons show and hide together with the template, and their own visibility settings, like **Loading Requirements**, don't count. The copyright text in the Title screen always stays visible. |
 
 ## Label Alignment for All Buttons
 
@@ -52,3 +53,4 @@ To only align the labels and keep their texts:
 - Only Button elements can be templates, but they work for vanilla and custom buttons and sliders.
 - A screen can have one template for buttons and one for sliders at the same time. With more than one template for the same kind, only one of them works.
 - A template only works while it's visible. With [requirements](/element-visibility) on the template, you can turn it on and off.
+- A template with **Share Visibility in Template Mode** keeps working while it's hidden, so the buttons hide with it. With requirements on such a template, you can hide all buttons of the screen at once.
