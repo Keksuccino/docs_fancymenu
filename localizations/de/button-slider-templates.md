@@ -1,57 +1,59 @@
 ---
-title: Vorlagen für Buttons und Schieberegler
+title: Vorlagen für Schaltflächen und Schieberegler
 description: >-
-  Übertrage Texturen, Sounds und Beschriftungsstil eines Vorlagen-Buttons auf
-  alle Buttons oder Schieberegler eines Bildschirms.
-sourceBlobSha: 805a2ae3221a644c78cd5eafebc5579bc8d60815
+  Übernimm Texturen, Sounds und Beschriftungsstil einer Vorlagen-Schaltfläche
+  für alle Schaltflächen oder Schieberegler eines Bildschirms.
+sourceBlobSha: dcecf1f4b8ed8fd276d04cbd060f308c22ea655e
 ---
 
-# Vorlagen für Buttons und Schieberegler
+# Vorlagen für Schaltflächen und Schieberegler
 
-Eine Vorlage ist ein [Button-Element](/elements#button), das sein Aussehen an alle anderen Buttons oder Schieberegler auf dem Bildschirm weitergibt – sowohl an die standardmäßigen als auch an deine eigenen. Änderst du die Vorlage, ändern sie sich alle mit.
+Eine Vorlage ist ein [Schaltflächenelement](/elements#button), dessen Aussehen auf alle anderen Schaltflächen oder Schieberegler des Bildschirms übertragen wird – sowohl auf die Standard- als auch auf deine eigenen. Änderst du die Vorlage, ändern sich alle anderen ebenfalls.
 
 > [!TIP]
-> Wenn alle Menüs im Spiel gleich aussehen sollen, verwende stattdessen [globale Anpassungen](/global-customizations). Vorlagen gelten für einen einzelnen Bildschirm oder für alle Bildschirme, die ein [universelles Layout](/universal-layouts) lädt.
+> Soll in jedem Menü des Spiels dasselbe Aussehen gelten, verwende stattdessen [Globale Anpassungen](/global-customizations). Vorlagen gelten für einen Bildschirm oder für alle Bildschirme, die ein [universelles Layout](/universal-layouts) lädt.
 
 # Eine Vorlage erstellen
 
-1. Füge dem Layout ein Button-Element hinzu.
+1. Füge dem Layout ein Schaltflächenelement hinzu.
 2. Klicke mit der rechten Maustaste darauf, öffne **Vorlageneinstellungen** und aktiviere den **Vorlagenmodus**.
-3. Setze **Einstellungen teilen mit** auf **Buttons** oder **Schieberegler**.
-4. Weise der Vorlage wie jedem anderen Button die gewünschten Texturen, Sounds und Beschriftungseinstellungen zu. Bei **Schieberegler** gelten die Textureinstellungen für Schieberegler.
+3. Setze **Einstellungen teilen mit** auf **Schaltflächen** oder **Schieberegler**.
+4. Weise der Vorlage wie jeder anderen Schaltfläche die gewünschten Texturen, Sounds und Beschriftungseinstellungen zu. Ist **Schieberegler** ausgewählt, gelten die Textureinstellungen für Schieberegler.
 
-Außerhalb des Editors wird die Vorlage nicht angezeigt. Platziere sie also so, dass sie nicht im Weg ist. Im Editor sieht eine Vorlage für Schieberegler wie ein Schieberegler aus.
+Außerhalb des Editors wird die Vorlage nicht angezeigt. Platziere sie also an einer Stelle, an der sie nicht stört. Im Editor sieht eine Vorlage für Schieberegler wie ein Schieberegler aus.
 
-# Was Vorlagen weitergeben
+# Was Vorlagen teilen
 
 ## Immer
 
-- Ihre Button-Texturen (oder Schieberegler-Texturen) samt [Neun-Slice-Einstellungen](/nine-slicing-and-tiling).
-- Ihre Sounds für Hover, Hover-Ende und Klick.
+- Die Schaltflächen- (oder Schieberegler-)Texturen sowie deren Einstellungen für [Nine-Slicing](/nine-slicing-and-tiling).
+- Die Sounds für Darüberfahren, Verlassen und Klicken.
 
-Solange eine Vorlage aktiv ist, verwenden die Buttons deren Texturen und Sounds statt ihrer eigenen. Hat die Vorlage keine Texturen, verwenden die Buttons ebenfalls nicht ihre eigenen.
+Solange eine Vorlage aktiv ist, verwenden die Schaltflächen ihre Texturen und Sounds anstelle der eigenen. Hat die Vorlage keine Texturen, verwenden die Schaltflächen ebenfalls keine eigenen Texturen.
 
-## Wenn du die Option aktivierst
+## Bei Aktivierung
 
 Aktiviere diese Optionen in den **Vorlageneinstellungen** der Vorlage:
 
-| Einstellung | Was die Buttons von der Vorlage übernehmen |
+| Einstellung | Was die Schaltflächen von der Vorlage übernehmen |
 |---|---|
-| **Beschriftung im Vorlagenmodus teilen** | **Beschriftung** und **Hover-Beschriftung** sowie den gesamten Beschriftungsstil: **Beschriftungsausrichtung**, **Beschriftungsgröße**, **Grundfarbe der Beschriftung**, **Hover-Farbe der Beschriftung**, **Beschriftungsschatten** und **Beschriftung beim Hover unterstreichen**. |
-| **X-Position im Vorlagenmodus teilen** und **Y-Position im Vorlagenmodus teilen** | Die Position. Standardmäßige Buttons werden erst verschoben, wenn ihr **Ankerpunkt** nicht mehr auf **Standard (Original)** gesetzt ist. |
+| **Beschriftung im Vorlagenmodus teilen** | **Beschriftung** und **Beschriftung bei Darüberfahren** sowie den gesamten Beschriftungsstil: **Beschriftungsausrichtung**, **Beschriftungsskalierung**, **Grundfarbe der Beschriftung**, **Farbe der Beschriftung bei Darüberfahren**, **Beschriftungsschatten** und **Beschriftung beim Darüberfahren unterstreichen**. |
+| **X-Position im Vorlagenmodus teilen** und **Y-Position im Vorlagenmodus teilen** | Die Position. Standard-Schaltflächen werden erst verschoben, wenn ihr **Ankerpunkt** nicht mehr auf **Standard (Original)** steht. |
 | **Deckkraft im Vorlagenmodus teilen** | Die Deckkraft. |
+| **Sichtbarkeit im Vorlagenmodus teilen** | Die Sichtbarkeit. Die Schaltflächen werden zusammen mit der Vorlage ein- und ausgeblendet; ihre eigenen Sichtbarkeitseinstellungen, etwa **Ladeanforderungen**, werden ignoriert. Der Copyright-Text auf dem Titelbildschirm bleibt immer sichtbar. |
 
-## Beschriftungsausrichtung für alle Buttons
+## Beschriftungsausrichtung für alle Schaltflächen
 
-Mit **Beschriftung im Vorlagenmodus teilen** übernehmen alle Buttons auch den Text der Vorlage. Diese Option ist daher für Bildschirme gedacht, auf denen alle Buttons denselben Text anzeigen sollen.
+Mit **Beschriftung im Vorlagenmodus teilen** übernehmen alle Schaltflächen auch den Text der Vorlage. Diese Option ist daher für Bildschirme gedacht, auf denen alle Schaltflächen denselben Text haben sollen.
 
-So richtest du nur die Beschriftungen aus und behältst ihre Texte bei:
+So kannst du nur die Beschriftungen ausrichten und ihre Texte beibehalten:
 
-- Für einen einzelnen Bildschirm wählst du die Buttons mit `Ctrl` + Klick aus (siehe [Auswählen](/layout-editor#selecting)), klickst mit der rechten Maustaste auf einen davon und legst **Beschriftungsausrichtung** einmal für alle fest.
-- Für alle Menüs verwendest du **Beschriftungsausrichtung** unter [globalen Anpassungen](/global-customizations#labels).
+- Für einen Bildschirm: Wähle die Schaltflächen mit `Strg` + Klick aus (siehe [Auswählen](/layout-editor#selecting)), klicke mit der rechten Maustaste auf eine davon und lege einmalig für alle die **Beschriftungsausrichtung** fest.
+- Für alle Menüs: Verwende **Beschriftungsausrichtung** unter [Globale Anpassungen](/global-customizations#labels).
 
-# Gut zu wissen
+# Wissenswertes
 
-- Nur Button-Elemente können Vorlagen sein, sie funktionieren aber mit standardmäßigen und benutzerdefinierten Buttons und Schiebereglern.
-- Ein Bildschirm kann gleichzeitig eine Vorlage für Buttons und eine für Schieberegler haben. Gibt es mehrere Vorlagen derselben Art, ist nur eine davon aktiv.
-- Eine Vorlage funktioniert nur, solange sie sichtbar ist. Mit [Anforderungen](/element-visibility) für die Vorlage kannst du sie ein- und ausschalten.
+- Nur Schaltflächenelemente können als Vorlagen dienen. Sie funktionieren jedoch mit Standard- und benutzerdefinierten Schaltflächen sowie Schiebereglern.
+- Ein Bildschirm kann gleichzeitig eine Vorlage für Schaltflächen und eine für Schieberegler haben. Gibt es mehrere Vorlagen desselben Typs, funktioniert nur eine davon.
+- Eine Vorlage funktioniert nur, solange sie sichtbar ist. Mit [Bedingungen](/element-visibility) für die Vorlage kannst du sie ein- und ausschalten.
+- Eine Vorlage mit **Sichtbarkeit im Vorlagenmodus teilen** funktioniert auch dann weiter, wenn sie ausgeblendet ist; die Schaltflächen werden dann ebenfalls ausgeblendet. Mit Bedingungen für eine solche Vorlage kannst du alle Schaltflächen des Bildschirms auf einmal ausblenden.

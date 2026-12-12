@@ -1,57 +1,59 @@
 ---
-title: Modelos de Botões e Controles Deslizantes
+title: Modelos de botões e controles deslizantes
 description: >-
-  Aplique a todos os botões ou controles deslizantes de uma tela as texturas, os
-  sons e o estilo de rótulo de um botão modelo.
-sourceBlobSha: 805a2ae3221a644c78cd5eafebc5579bc8d60815
+  Aplique a textura, os sons e o estilo dos rótulos de um botão de modelo a
+  todos os botões ou controles deslizantes de uma tela.
+sourceBlobSha: dcecf1f4b8ed8fd276d04cbd060f308c22ea655e
 ---
 
-# Modelos de Botões e Controles Deslizantes
+# Modelos de botões e controles deslizantes
 
-Um modelo é um [elemento Botão](/elements#button) que aplica sua aparência a todos os outros botões ou controles deslizantes da tela, tanto os padrão quanto os criados por você. Altere o modelo e todos eles serão alterados junto com ele.
+Um modelo é um [elemento Botão](/elements#button) que aplica sua aparência a todos os outros botões ou a todos os controles deslizantes da tela, tanto os nativos quanto os personalizados. Altere o modelo e todos eles serão alterados junto com ele.
 
 > [!TIP]
-> Para manter a mesma aparência em todos os menus do jogo, use [Personalizações Globais](/global-customizations). Os modelos são para uma única tela ou para todas as telas carregadas por um [layout universal](/universal-layouts).
+> Para manter a mesma aparência em todos os menus do jogo, use [Personalizações globais](/global-customizations). Os modelos se aplicam a uma única tela ou a todas as telas carregadas por um [layout universal](/universal-layouts).
 
-# Criar um Modelo
+# Criar um modelo
 
 1. Adicione um elemento Botão ao layout.
-2. Clique nele com o botão direito, abra **Configurações do Modelo** e ative **Modo de Modelo**.
-3. Em **Compartilhar Configurações Com**, selecione **Botões** ou **Controles Deslizantes**.
-4. Defina as texturas, os sons e as configurações de rótulo desejados para o modelo, como faria com qualquer outro botão. Quando **Controles Deslizantes** estiver selecionado, as configurações de textura serão as dos controles deslizantes.
+2. Clique nele com o botão direito, abra **Configurações do modelo** e ative **Modo de modelo**.
+3. Em **Compartilhar configurações com**, selecione **Botões** ou **Controles deslizantes**.
+4. Defina as texturas, os sons e as configurações de rótulo que você deseja para o modelo, como faria com qualquer outro botão. Quando **Controles deslizantes** estiver selecionado, as configurações de textura serão as dos controles deslizantes.
 
-O modelo não aparece fora do editor, então coloque-o onde não atrapalhe. No editor, um modelo para controles deslizantes tem a aparência de um controle deslizante.
+O modelo não aparece fora do editor, então coloque-o onde não atrapalhe. No editor, um modelo para controles deslizantes se parece com um controle deslizante.
 
-# O Que os Modelos Compartilham
+# O que os modelos compartilham
 
 ## Sempre
 
-- As texturas do botão (ou as texturas dos controles deslizantes), com as configurações de [divisão em nove partes](/nine-slicing-and-tiling).
+- As texturas do botão (ou as texturas do controle deslizante) e suas configurações de [divisão em nove partes](/nine-slicing-and-tiling).
 - Os sons de passar o cursor, tirar o cursor e clicar.
 
-Enquanto um modelo estiver ativo, os botões usarão as texturas e os sons dele, em vez dos próprios. Se o modelo não tiver texturas, os botões também não usarão as próprias texturas.
+Enquanto um modelo estiver ativo, os botões usarão as texturas e os sons dele em vez dos próprios. Se o modelo não tiver texturas, os botões também não usarão as próprias texturas.
 
-## Ao Ativar
+## Ao ativar
 
-Ative estas opções em **Configurações do Modelo** do modelo:
+Ative estas opções em **Configurações do modelo**:
 
 | Configuração | O que os botões recebem do modelo |
 |---|---|
-| **Compartilhar Rótulo no Modo de Modelo** | O **Rótulo** e o **Rótulo ao Passar o Cursor** do modelo, além de todo o estilo do rótulo: **Alinhamento do Rótulo**, **Escala do Rótulo**, **Cor Base do Rótulo**, **Cor do Rótulo ao Passar o Cursor**, **Sombra do Rótulo** e **Sublinhar Rótulo ao Passar o Cursor**. |
-| **Compartilhar Posição X no Modo de Modelo** e **Compartilhar Posição Y no Modo de Modelo** | A posição do modelo. Os botões padrão só se movem quando o **Ponto de Ancoragem** é diferente de **Padrão (Original)**. |
-| **Compartilhar Opacidade no Modo de Modelo** | A opacidade do modelo. |
+| **Compartilhar rótulo no modo de modelo** | **Rótulo** e **Rótulo ao passar o cursor** do modelo, além de todo o estilo do rótulo: **Alinhamento do rótulo**, **Escala do rótulo**, **Cor base do rótulo**, **Cor do rótulo ao passar o cursor**, **Sombra do rótulo** e **Sublinhar rótulo ao passar o cursor**. |
+| **Compartilhar posição X no modo de modelo** e **Compartilhar posição Y no modo de modelo** | A posição do modelo. Os botões nativos só se movem quando seu **Ponto de ancoragem** é diferente de **Nativo (original)**. |
+| **Compartilhar opacidade no modo de modelo** | A opacidade do modelo. |
+| **Compartilhar visibilidade no modo de modelo** | A visibilidade do modelo. Os botões aparecem e desaparecem junto com ele, e as configurações de visibilidade próprias deles, como **Requisitos de carregamento**, não são consideradas. O texto de direitos autorais na tela de título permanece sempre visível. |
 
-## Alinhamento de Rótulo para Todos os Botões
+## Alinhamento do rótulo para todos os botões
 
-Com **Compartilhar Rótulo no Modo de Modelo**, todos os botões também recebem o texto do modelo. Portanto, essa opção serve para telas em que todos os botões devem ter o mesmo texto.
+Com **Compartilhar rótulo no modo de modelo** ativado, todos os botões também recebem o texto do modelo. Portanto, essa opção foi criada para telas em que todos os botões devem ter o mesmo texto.
 
-Para alinhar apenas os rótulos e manter os textos:
+Para alinhar apenas os rótulos e manter os textos de cada botão:
 
-- Em uma tela, selecione os botões com `Ctrl` + clique (consulte [Selecionar](/layout-editor#selecting)), clique com o botão direito em um deles e defina **Alinhamento do Rótulo** uma única vez para todos.
-- Para todos os menus, use **Alinhamento do Rótulo** em [Personalizações Globais](/global-customizations#labels).
+- Em uma tela, selecione os botões usando `Ctrl` + clique (consulte [Selecionar](/layout-editor#selecting)), clique com o botão direito em um deles e defina **Alinhamento do rótulo** uma vez para todos.
+- Em todos os menus, use **Alinhamento do rótulo** em [Personalizações globais](/global-customizations#labels).
 
-# É Bom Saber
+# Informações úteis
 
-- Somente elementos Botão podem ser modelos, mas eles funcionam com botões e controles deslizantes padrão ou personalizados.
-- Uma tela pode ter um modelo para botões e outro para controles deslizantes ao mesmo tempo. Se houver mais de um modelo do mesmo tipo, apenas um deles funcionará.
-- Um modelo só funciona enquanto estiver visível. Com [requisitos](/element-visibility) no modelo, você pode ativá-lo e desativá-lo.
+- Apenas elementos Botão podem ser modelos, mas eles funcionam com botões e controles deslizantes nativos e personalizados.
+- Uma tela pode ter, ao mesmo tempo, um modelo para botões e outro para controles deslizantes. Se houver mais de um modelo do mesmo tipo, apenas um deles funcionará.
+- Um modelo só funciona enquanto estiver visível. Você pode ativá-lo e desativá-lo usando [requisitos](/element-visibility).
+- Um modelo com **Compartilhar visibilidade no modo de modelo** continua funcionando mesmo quando está oculto, e os botões também ficam ocultos com ele. Se você adicionar requisitos a esse tipo de modelo, poderá ocultar todos os botões da tela de uma só vez.

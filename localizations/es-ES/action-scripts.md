@@ -1,147 +1,147 @@
 ---
 title: Scripts de acciones
 description: >-
-  Haz que los botones y menús hagan cosas con scripts de acciones y descubre
+  Haz que los botones y los menús realicen acciones con scripts, y descubre
   todas las acciones de FancyMenu.
-sourceBlobSha: 07ed5af6f189a91c518131cf3a7ab7a1e0a8305d
+sourceBlobSha: 24255726eadbcdd8e9426c58a78c97a6f94626ce
 ---
 
 # Scripts de acciones
 
-Un script de acciones es una lista de cosas que hace FancyMenu cuando ocurre algo, como al hacer clic en un botón o al abrirse un menú. Cada elemento es una acción: abrir un menú, conectarse a un servidor, mostrar un mensaje, reproducir un sonido y mucho más. Las instrucciones como IF y WHILE determinan qué acciones se ejecutan y con qué frecuencia.
+Un script de acciones es una lista de cosas que FancyMenu hace cuando ocurre algo, como al hacer clic en un botón o al abrir un menú. Cada elemento es una acción: abrir un menú, conectarse a un servidor, mostrar un mensaje, reproducir un sonido y mucho más. Las instrucciones como IF y WHILE deciden qué acciones se ejecutan y con qué frecuencia.
 
 > [!CAUTION]
-> Los scripts de acciones pueden modificar archivos, ponerse en contacto con servidores, abrir enlaces y ejecutar comandos. Usa únicamente scripts de diseños en los que confíes.
+> Los scripts de acciones pueden modificar archivos, conectarse a servidores, abrir enlaces y ejecutar comandos. Utiliza únicamente scripts de diseños en los que confíes.
 
-<img width="800" alt="El script de acciones de un botón se crea en el editor de diseños: Edit Action Script, el selector de acciones con Show Toast y el título y mensaje del aviso" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_make.gif?raw=true">
+<img width="800" alt="El script de acciones de un botón se crea en el editor de diseños: Edit Action Script, el selector de acciones con Show Toast y el título y el mensaje del aviso" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_make.gif?raw=true">
 
 # Crear un script de acciones
 
-1. En el editor de diseños, haz clic derecho en un botón y selecciona **Editar script de acciones**.
+1. En el editor de diseños, haz clic derecho en un botón y selecciona **Edit Action Script**.
 2. Pulsa `A` para abrir el selector de acciones.
-3. Busca la acción, haz clic en ella y selecciona **Siguiente paso**.
-4. Configura la acción en su ventana y selecciona **Listo**. Para las acciones sin ajustes, solo tienes que seleccionar **Listo** en el selector.
-5. Selecciona **Listo** en el editor de scripts y guarda el diseño.
+3. Busca la acción, haz clic en ella y selecciona **Next Step**.
+4. Configura la acción en su ventana y selecciona **Done**. Las acciones sin opciones solo necesitan que selecciones **Done** en el selector.
+5. Selecciona **Done** en el editor de scripts y, a continuación, guarda el diseño.
 
-Fuera del editor, el botón ejecuta su script cuando haces clic en él:
+Fuera del editor, el script del botón se ejecuta al hacer clic en él:
 
-<img width="800" alt="Al hacer clic en el botón What's New? de la pantalla del título, aparece un aviso con el título y el mensaje de la actualización" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_use.gif?raw=true">
+<img width="800" alt="Al hacer clic en el botón What's New? de la pantalla de título, aparece un aviso con el título y el mensaje de la actualización" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_use.gif?raw=true">
 
 > [!TIP]
-> Haz clic derecho en el área del script y abre **Añadir acción** para ver una lista de todas las acciones. Haz clic derecho en una acción de la lista para añadirla a favoritos y que aparezca en la parte superior.
+> Haz clic derecho en el área del script y abre **Add Action** para ver una lista de todas las acciones. Haz clic derecho en una acción de la lista para añadirla a favoritos y que aparezca en la parte superior.
 
 # Dónde puedes usar scripts de acciones
 
-| Dónde | Se ejecuta cuando | Dónde editarlo |
+| Dónde | Cuándo se ejecuta | Dónde se edita |
 |---|---|---|
-| [Botón](/elements#button) | Se hace clic en el botón. | Haz clic derecho en el botón -> **Editar script de acciones** |
-| [Control deslizante](/elements#slider) | Cambia el valor del control deslizante. `$$value` es el nuevo valor. | Haz clic derecho en el control deslizante -> **Editar script de acciones** |
-| [Casilla](/elements#checkbox) | Se marca o desmarca la casilla. `$$value` es su nuevo estado: `true` o `false`. | Haz clic derecho en la casilla -> **Editar script de acciones** |
-| [Temporizador](/elements#ticker) | Según indique su **Modo de temporizador**: repetidamente, una vez por sesión de juego o una vez al cargar el menú. | Haz clic derecho en el temporizador -> **Editar script de acciones** |
-| Al abrir un menú | Se abre el menú del diseño. | Haz clic derecho en el fondo del editor -> **Editar script de acciones «Abrir pantalla»** |
-| Al cerrar un menú | Se cierra el menú del diseño. | Haz clic derecho en el fondo del editor -> **Editar script de acciones «Cerrar pantalla»** |
-| [Escuchas](/listeners) | Se produce el evento que detectan, como pulsar una tecla o recibir un mensaje en el chat. | **Barra de menú -> Personalización -> Gestionar escuchas** |
-| [Programadores](/schedulers) | Cuando se cumple su temporizador, incluso si no hay ningún menú abierto. | **Barra de menú -> Personalización -> Gestionar programadores** |
+| [Botón](/elements#button) | Al hacer clic en el botón. | Haz clic derecho en el botón -> **Edit Action Script** |
+| [Control deslizante](/elements#slider) | Cuando cambia el valor del control. `$$value` es el nuevo valor. | Haz clic derecho en el control deslizante -> **Edit Action Script** |
+| [Casilla](/elements#checkbox) | Al marcar o desmarcar la casilla. `$$value` es su nuevo estado: `true` o `false`. | Haz clic derecho en la casilla -> **Edit Action Script** |
+| [Ticker](/elements#ticker) | Según lo que indique **Tick Mode**: repetidamente, una vez por sesión de juego o una vez al cargar el menú. | Haz clic derecho en el ticker -> **Edit Action Script** |
+| Al abrir un menú | Cuando se abre el menú del diseño. | Haz clic derecho en el fondo del editor -> **Edit 'Open Screen' Action Script** |
+| Al cerrar un menú | Cuando se cierra el menú del diseño. | Haz clic derecho en el fondo del editor -> **Edit 'Close Screen' Action Script** |
+| [Listeners](/listeners) | Cuando se produce su evento, como al pulsar una tecla o recibir un mensaje de chat. | **barra de menú -> Customization -> Manage Listeners** |
+| [Programadores](/schedulers) | Cuando se cumple su temporizador, incluso si no hay ningún menú abierto. | **barra de menú -> Customization -> Manage Schedulers** |
 
-También puedes acceder a los scripts de apertura y cierre desde el menú **Diseño -> Propiedades del diseño** del editor.
+Los scripts de apertura y cierre también están en el menú **Layout -> Layout Properties** del editor.
 
 # El editor de scripts
 
-- Las acciones se ejecutan de arriba abajo. Las entradas de una instrucción o carpeta aparecen sangradas debajo de esta.
-- Las nuevas entradas se añaden debajo de la entrada seleccionada. Si seleccionas una instrucción o carpeta, se añaden al principio de esta.
-- Haz doble clic en un valor para editarlo directamente en la lista. Si un valor muestra un breve resumen, se abrirá su ventana.
-- Arrastra las entradas para moverlas. Las cadenas IF, los bucles y las carpetas se pueden contraer con el pequeño botón que tienen delante. Esto solo cambia la vista.
-- La barra de la derecha es un mapa de todo el script. Haz clic en ella para saltar a una parte.
-- Haz clic derecho en el área del script para ver el resto de opciones, como añadir instrucciones y **Exportar script de acciones para IA** (consulta [Exportar para IA](/export-for-ai)).
-- Si seleccionas **Cancelar** o cierras la ventana, se descartan los cambios. Si hay cambios, el editor te lo pregunta antes.
+- Las acciones se ejecutan de arriba abajo. Las entradas dentro de una instrucción o carpeta aparecen sangradas debajo de ella.
+- Las entradas nuevas se añaden debajo de la entrada seleccionada. Si hay una instrucción o carpeta seleccionada, se añaden al principio de esta.
+- Haz doble clic en un valor para editarlo directamente en la lista. Si el valor muestra un resumen breve, se abrirá su ventana.
+- Arrastra las entradas para moverlas. Las cadenas IF, los bucles y las carpetas se pueden contraer con el pequeño control que aparece delante. Esto solo cambia la vista.
+- La barra de la derecha es un mapa de todo el script. Haz clic en ella para saltar a una sección.
+- Haz clic derecho en el área del script para acceder a las demás opciones, como añadir instrucciones y **Export Action Script for AI** (consulta [Exportar para IA](/export-for-ai)).
+- Si seleccionas **Cancel** o cierras la ventana, se descartan los cambios. Si los hay, el editor te lo preguntará antes.
 
 ## Atajos
 
 En macOS, `Ctrl` equivale a `Cmd`.
 
-| Atajo | Qué hace |
+| Atajo | Acción |
 |---|---|
 | `A` | Abre el selector de acciones. |
 | `Enter` | Edita la entrada seleccionada. |
 | `Delete` | Elimina la entrada seleccionada. |
-| `Arriba` / `Abajo` | Selecciona la entrada anterior o siguiente. |
-| `Shift + Arriba` / `Shift + Abajo` | Mueve la entrada seleccionada hacia arriba o abajo. |
+| `Up` / `Down` | Selecciona la entrada anterior o siguiente. |
+| `Shift + Up` / `Shift + Down` | Mueve la entrada seleccionada hacia arriba o hacia abajo. |
 | `Ctrl + C` / `Ctrl + V` | Copia y pega una acción. No se pueden copiar instrucciones ni bloques. |
 | `Ctrl + Z` | Deshacer. |
 | `Ctrl + Y` o `Ctrl + Shift + Z` | Rehacer. |
-| `Ctrl + S` | Guarda el script y cierra el editor, igual que **Listo**. |
+| `Ctrl + S` | Guarda el script y cierra el editor, igual que **Done**. |
 
 # Instrucciones
 
-Las instrucciones determinan qué acciones se ejecutan y con qué frecuencia. Añádelas haciendo clic derecho en el área del script.
+Las instrucciones deciden qué acciones se ejecutan y con qué frecuencia. Añádelas haciendo clic derecho en el área del script.
 
 ## If, Else-If y Else
 
-**Añadir instrucción IF** solicita [requisitos](/conditions). Las acciones de IF solo se ejecutan si se cumplen.
+**Add IF Statement** solicita [requisitos](/conditions). Las acciones dentro de IF solo se ejecutan si se cumplen.
 
-Haz clic derecho en una instrucción IF para añadir más elementos a su cadena:
+Haz clic derecho en una instrucción IF para añadir elementos a la cadena:
 
-- **Añadir instrucción ELSE-IF**: comprueba sus propios requisitos si no se ha ejecutado la instrucción IF anterior.
-- **Añadir instrucción ELSE**: se ejecuta si no se ha ejecutado nada de lo anterior en la cadena.
+- **Append ELSE-IF Statement**: comprueba sus propios requisitos si no se ha ejecutado el IF anterior.
+- **Append ELSE Statement**: se ejecuta si no se ha ejecutado ninguna instrucción anterior de la cadena.
 
-Por ejemplo, una instrucción IF con **El diseño está activado** puede mostrar un aviso únicamente mientras esté activo el diseño de invierno, y una instrucción ELSE puede reproducir un sonido en caso contrario.
+Por ejemplo, un IF con **Is Layout Enabled** puede mostrar un aviso solo mientras esté activado el diseño de invierno, y un ELSE puede reproducir un sonido en caso contrario.
 
 ## Bucle While
 
-**Añadir bucle WHILE** repite sus acciones mientras se cumplan sus [requisitos](/conditions).
+**Add WHILE Loop** repite sus acciones mientras se cumplan sus [requisitos](/conditions).
 
-Cada ejecución se detiene después de 3 segundos, así que un bucle infinito no puede bloquear el juego. No es un temporizador: para ejecutar cosas más tarde o repetidamente, usa [Ejecutar más tarde](#execute-later), un [temporizador](/elements#ticker) o un [programador](/schedulers).
+Cada ejecución se detiene al cabo de 3 segundos, así que un bucle infinito no puede bloquear el juego. No es un temporizador: para acciones que deban ejecutarse más tarde o repetidamente, usa [Execute Later](#execute-later), un [Ticker](/elements#ticker) o un [programador](/schedulers).
 
 ## Bucle For Each
 
-**Añadir bucle FOR EACH** ejecuta sus acciones una vez por cada elemento de una [variable de lista](/variables#text-and-list-variables), desde el primero hasta el último.
+**Add FOR EACH Loop** ejecuta sus acciones una vez por cada elemento de una [variable de lista](/variables#text-and-list-variables), desde el primero hasta el último.
 
-- `$$list_entry` es el elemento actual y `$$list_index` su índice. El índice del primer elemento es 0.
+- `$$list_entry` es el elemento actual y `$$list_index` es su índice. El primer elemento tiene el índice 0.
 - Ambos funcionan en los valores de las acciones y en los requisitos del bucle.
 - Escribe el nombre de la lista sin `$$`, por ejemplo, `quest_log`. También puedes usar marcadores de posición en el nombre.
-- El bucle lee la lista una sola vez al empezar, así que las acciones que contiene pueden modificarla sin problemas.
-- Al igual que los bucles WHILE, cada ejecución se detiene después de 3 segundos.
+- El bucle lee la lista una sola vez, al iniciarse, así que las acciones que contiene pueden modificarla sin problemas.
+- Al igual que los bucles WHILE, cada ejecución se detiene al cabo de 3 segundos.
 
 Consulta [Recorrer una lista](/variables#going-through-a-list) para ver ejemplos.
 
 # Bloques
 
-Los bloques cambian cuándo se ejecutan las acciones o ayudan a mantener ordenado el script. Añádelos haciendo clic derecho en el área del script.
+Los bloques modifican cuándo se ejecutan las acciones o ayudan a mantener organizado el script. Añádelos haciendo clic derecho en el área del script.
 
-## Bloque de retardo
+## Bloque Delay Gate
 
-**Añadir bloque DELAY GATE** retrasa sus acciones durante un tiempo en milisegundos (`1000` equivale a un segundo).
+**Add DELAY GATE Block** retrasa sus acciones durante un tiempo expresado en milisegundos (`1000` equivale a un segundo).
 
-- La primera vez que el script llega al bloque, inicia el temporizador y omite sus acciones. El resto del script continúa de inmediato.
-- Cada vez que el script vuelve a llegar al bloque antes de que termine el tiempo, vuelve a omitir esas acciones.
-- A partir de entonces, sus acciones se ejecutan cada vez que el script llega al bloque.
-- En los scripts de elementos, el temporizador vuelve a empezar al abrirse de nuevo el menú o al cambiar su tamaño.
+- La primera vez que el script llega al bloque, inicia el temporizador y omite sus acciones. El resto del script continúa inmediatamente.
+- Si el script vuelve a llegar al bloque antes de que termine el tiempo, vuelve a omitirlas.
+- A partir de ese momento, sus acciones se ejecutan cada vez que el script llega al bloque.
+- En los scripts de los elementos, el temporizador se reinicia cuando se vuelve a abrir o cambiar de tamaño el menú.
 
-Es una buena opción para los [temporizadores](/elements#ticker), por ejemplo, para mostrar algo solo cuando el menú lleve abierto unos segundos. No ejecuta nada por sí solo: para eso, usa Ejecutar más tarde.
+Es ideal para los [Tickers](/elements#ticker), por ejemplo, para mostrar algo solo después de que un menú lleve abierto unos segundos. El bloque nunca ejecuta acciones por sí solo: para eso, usa Execute Later.
 
-## Ejecutar más tarde
+## Execute Later
 
-**Añadir bloque EXECUTE LATER** ejecuta sus acciones una vez, tras un tiempo en milisegundos. El resto del script continúa de inmediato.
+**Add EXECUTE LATER Block** ejecuta sus acciones una vez, tras un tiempo expresado en milisegundos. El resto del script continúa inmediatamente.
 
-Cada vez que el script llega al bloque, se inicia una nueva cuenta atrás. Es útil para scripts que solo se ejecutan una vez, como al hacer clic en un botón o al abrir un menú.
+Cada vez que el script llega al bloque, inicia una nueva cuenta atrás. Es ideal para scripts que solo se ejecutan una vez, como al hacer clic en un botón o al abrir un menú.
 
 ## Carpeta
 
-**Añadir carpeta** agrupa acciones bajo un nombre. Ejecuta todo lo que contiene y sirve únicamente para mantener ordenados los scripts largos. Haz doble clic en el nombre para cambiarlo.
+**Add Folder** agrupa acciones bajo un nombre. Ejecuta todo lo que contiene y sirve únicamente para organizar scripts largos. Haz doble clic en su nombre para cambiarlo.
 
 ## Comentario
 
-**Añadir comentario** añade una nota para ti. No hace nada. Haz doble clic para editarla.
+**Add Comment** añade una nota para ti. No hace nada más. Haz doble clic en ella para editarla.
 
 # Cómo se ejecutan los scripts
 
-- Las acciones se ejecutan de arriba abajo. Si una acción falla, se escribe un error en el registro del juego, pero el resto del script sigue ejecutándose.
-- Los marcadores de posición de los valores se sustituyen por su valor actual justo cuando se ejecuta la acción, así que esta ve los cambios realizados por las acciones anteriores.
-- Las descargas, la extracción de archivos ZIP y las solicitudes web se completan en segundo plano. La acción siguiente no espera a que terminen. Para ejecutar acciones cuando hayan terminado, usa las escuchas [**Al descargar un archivo mediante una acción**](/listeners#on-file-downloaded-via-action) y [**Al extraer un ZIP mediante una acción**](/listeners#on-zip-extracted-via-action), o una variable de respuesta de [**Enviar solicitud HTTP**](#send-http-request).
+- Las acciones se ejecutan de arriba abajo. Si una acción falla, se escribe un error en el registro del juego y el resto del script continúa.
+- Los marcadores de posición de los valores se sustituyen por su valor actual justo cuando se ejecuta la acción. Así, una acción ve los cambios realizados por las acciones anteriores.
+- Las descargas, la extracción de archivos ZIP y las solicitudes web se completan en segundo plano. La acción siguiente no espera a que terminen. Para ejecutar acciones cuando finalicen, usa los listeners [**On File Downloaded via Action**](/listeners#on-file-downloaded-via-action) y [**On ZIP Extracted via Action**](/listeners#on-zip-extracted-via-action), o una variable de respuesta de [**Send HTTP Request**](#send-http-request).
 
 # Valores de las acciones
 
-La mayoría de las acciones necesitan un valor, como la dirección de un servidor. Los valores sencillos son texto que escribes. Las acciones con más ajustes tienen su propia ventana.
+La mayoría de las acciones necesitan un valor, como la dirección de un servidor. Los valores sencillos son texto que escribes. Las acciones con más opciones tienen su propia ventana.
 
 ## Marcadores de posición
 
@@ -153,724 +153,753 @@ Los valores pueden contener [marcadores de posición](/placeholders), como el no
 
 ## Variables $$
 
-Escribe `$$` seguido del nombre de una variable para usar su valor en una acción o un requisito. Se distingue entre mayúsculas y minúsculas. Esto funciona con dos tipos de variables:
+Escribe `$$` seguido del nombre de una variable para usar su valor en una acción o un requisito. Se distingue entre mayúsculas y minúsculas en los nombres. Esto funciona con dos tipos de variables:
 
-### Tus propias variables
+### Variables propias
 
-Todas las variables que crees en **Barra de menú -> Personalización -> Gestionar variables** funcionan con `$$` y su nombre. Una variable llamada `coins` se escribe `$$coins` en cualquier script. Por ejemplo, con este valor, **Mostrar en el chat [del lado del cliente]** le indica al jugador cuántas monedas tiene:
+Todas las variables que crees en **barra de menú -> Customization -> Manage Variables** funcionan con `$$` y su nombre. Una variable llamada `coins` se escribe `$$coins` en cualquier script. Por ejemplo, **Display In Chat [Client-Side]** con este valor indica al jugador cuántas monedas tiene:
 
 ```
 &6Tienes $$coins monedas.
 ```
 
-Consulta [Variables](/variables) para aprender a crearlas y modificarlas.
+Consulta [Variables](/variables) para saber cómo crearlas y modificarlas.
 
 ### Variables del script
 
-Algunas funciones proporcionan variables propias al script:
+Algunas funciones proporcionan sus propias variables al script:
 
 - Un [control deslizante](/elements#slider) proporciona `$$value`, su nuevo valor.
 - Una [casilla](/elements#checkbox) proporciona `$$value`, su nuevo estado: `true` o `false`.
-- Un [bucle For Each](#for-each-loop) proporciona `$$list_entry` y `$$list_index`.
-- Cada [escucha](/listeners#listener-variables) indica las variables que proporciona, como la tecla que se ha pulsado.
+- Un [bucle For Each](#bucle-for-each) proporciona `$$list_entry` y `$$list_index`.
+- Cada [listener](/listeners#listener-variables) indica las variables que proporciona, como la tecla que se ha pulsado.
 
-Solo existen mientras se ejecuta el script. Si una variable del script tiene el mismo nombre que una de tus variables, `$$name` hace referencia a la variable del script.
+Solo existen mientras se ejecuta el script. Si una de ellas tiene el mismo nombre que una de tus variables, `$$name` hace referencia a la variable del script.
 
 # Todas las acciones
 
-Todas las acciones de FancyMenu, agrupadas según lo que hacen.
+Todas las acciones de FancyMenu, organizadas según su función.
 
 ## Pantallas y menús
 
-### Abrir pantalla o interfaz gráfica personalizada
+### Open Screen or Custom GUI
 
-**Identificador:** `opengui`
+**Identifier:** `opengui`
 
-Abre un menú del juego, de un mod o una [interfaz gráfica personalizada](/custom-guis).
+Abre un menú del juego o de un mod, o una [interfaz personalizada](/custom-guis).
 
-**Valor:** el [identificador de pantalla](/screen-identifiers), por ejemplo, `options_screen`
+**Value:** el [identificador de pantalla](/screen-identifiers), por ejemplo, `options_screen`
 
-Se distingue entre mayúsculas y minúsculas. Algunos menús de mods no se pueden abrir de esta forma. En ese caso, usa [**Imitar botón vanilla/mod**](#mimic-vanillamod-button) en un botón que lo abra.
+Se distingue entre mayúsculas y minúsculas. Algunos menús de mods no se pueden abrir de esta forma. En ese caso, usa [**Mimic Vanilla/Mod Button**](#mimic-vanillamod-button) en un botón que los abra.
 
-### Cerrar pantalla
+### Close Screen
 
-**Identificador:** `closegui`
+**Identifier:** `closegui`
 
-Cierra el menú abierto. Si no estás en un mundo, se abre la pantalla del título.
+Cierra el menú abierto. Si no estás en un mundo, se abre la pantalla de título.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-### Actualizar pantalla
+### Update Screen
 
-**Identificador:** `update_screen`
+**Identifier:** `update_screen`
 
-Vuelve a crear el menú abierto, como cuando se cambia el tamaño de la ventana. Es útil después de cambiar la escala de la interfaz u otras opciones.
+Reconstruye el menú abierto, como al cambiar el tamaño de la ventana. Es útil después de modificar la escala de la interfaz u otras opciones.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-### Volver a la pantalla anterior
+### Back to Last Screen
 
-**Identificador:** `back_to_last_screen`
+**Identifier:** `back_to_last_screen`
 
-Vuelve al menú que estaba abierto anteriormente. Si se trata de una [interfaz gráfica personalizada](/custom-guis), vuelve al menú desde el que se abrió.
+Vuelve al menú que estaba abierto antes. En una [interfaz personalizada](/custom-guis), vuelve al menú desde el que se abrió.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-### Mostrar aviso
+### Show Toast
 
-**Identificador:** `show_toast`
+**Identifier:** `show_toast`
 
 Muestra una notificación en la esquina superior derecha. Se configura en su ventana:
 
-- **Ancho del aviso**: de 120 a 320 píxeles.
-- **Duración (ms)**: cuánto tiempo se muestra, desde 1 segundo (`1000`) hasta 10 minutos.
-- **Título** y **Mensaje**: texto con [códigos de formato](/text-formatting#minecraft-text-formatting) o en formato JSON de componentes de texto de Minecraft.
-- **Origen de la textura del icono** y **Origen de la textura del fondo**: [imágenes](/resources) opcionales. Los iconos quedan mejor a 20x20 píxeles y los fondos deberían tener 32 píxeles de alto y el mismo ancho que el aviso.
+- **Toast Width**: de 120 a 320 píxeles.
+- **Duration (ms)**: cuánto tiempo se muestra, desde 1 segundo (`1000`) hasta 10 minutos.
+- **Title** y **Message**: texto con [códigos de formato](/text-formatting#minecraft-text-formatting) o JSON de componentes de texto de Minecraft.
+- **Icon Texture Source** y **Background Texture Source**: [imágenes](/resources) opcionales. Los iconos se ven mejor a 20 × 20 píxeles; los fondos deberían tener 32 píxeles de alto y el mismo ancho que la notificación.
 
-### Imitar botón vanilla/mod
+### Mimic Vanilla/Mod Button
 
-**Identificador:** `mimicbutton`
+**Identifier:** `mimicbutton`
 
-Hace clic en un botón del juego o de un mod, como si lo hiciera el jugador.
+Hace clic en un botón del juego o de un mod como si lo hubiera hecho el jugador.
 
-**Valor:** el [localizador del elemento](/widget-locators) del botón, por ejemplo, `title_screen:mc_titlescreen_options_button`
+**Value:** el [localizador de widget](/widget-locators) del botón, por ejemplo, `title_screen:mc_titlescreen_options_button`
 
-Para obtenerlo, haz clic derecho en el botón del editor y selecciona **Copiar localizador del elemento**.
+Para obtenerlo, haz clic derecho en el botón del editor y selecciona **Copy Widget Locator**.
 
 ## Diseños y elementos
 
-### Alternar diseño
+### Toggle Layout
 
-**Identificador:** `toggle_layout`
+**Identifier:** `toggle_layout`
 
 Desactiva un diseño si está activado y lo activa si está desactivado.
 
-**Valor:** el nombre del diseño, sin `.txt`, por ejemplo, `winter_title_screen`
+**Value:** el nombre del diseño, sin `.txt`, por ejemplo, `winter_title_screen`
 
-### Activar diseño
+### Enable Layout
 
-**Identificador:** `enable_layout`
+**Identifier:** `enable_layout`
 
 Activa un diseño.
 
-**Valor:** el nombre del diseño, sin `.txt`
+**Value:** el nombre del diseño, sin `.txt`
 
-### Desactivar diseño
+### Disable Layout
 
-**Identificador:** `disable_layout`
+**Identifier:** `disable_layout`
 
 Desactiva un diseño.
 
-**Valor:** el nombre del diseño, sin `.txt`
+**Value:** el nombre del diseño, sin `.txt`
 
 Las tres acciones de diseño guardan el cambio y actualizan el menú abierto de inmediato. Se distingue entre mayúsculas y minúsculas en el nombre.
 
-### Alternar animador de elementos
+### Toggle Element Animator
 
-**Identificador:** `toggle_element_animator`
+**Identifier:** `toggle_element_animator`
 
-Activa un [animador de elementos](/element-animator) si está desactivado y lo desactiva si está activado. La animación empieza desde el principio. El estado se guarda.
+Activa un [animador de elementos](/element-animator) si está desactivado, o lo desactiva si está activado. La animación vuelve a empezar desde el principio. El estado se guarda.
 
-**Valor:** el identificador del animador de elementos
+**Value:** el identificador del animador de elementos
 
-### Activar animador de elementos
+### Enable Element Animator
 
-**Identificador:** `enable_element_animator`
+**Identifier:** `enable_element_animator`
 
-Activa un [animador de elementos](/element-animator). Si estaba desactivado, su animación empieza desde el principio.
+Activa un [animador de elementos](/element-animator). Si estaba desactivado, la animación vuelve a empezar desde el principio.
 
-**Valor:** el identificador del animador de elementos
+**Value:** el identificador del animador de elementos
 
-### Desactivar animador de elementos
+### Disable Element Animator
 
-**Identificador:** `disable_element_animator`
+**Identifier:** `disable_element_animator`
 
 Desactiva un [animador de elementos](/element-animator) y reinicia su animación.
 
-**Valor:** el identificador del animador de elementos
+**Value:** el identificador del animador de elementos
 
-### Reiniciar animador de elementos
+### Reset Element Animator
 
-**Identificador:** `reset_element_animator`
+**Identifier:** `reset_element_animator`
 
-Inicia desde el principio la animación de un [animador de elementos](/element-animator), sin activarlo ni desactivarlo.
+Reinicia desde el principio la animación de un [animador de elementos](/element-animator), sin activarlo ni desactivarlo.
 
-**Valor:** el identificador del animador de elementos
+**Value:** el identificador del animador de elementos
 
-### Establecer valor del campo de entrada de texto
+### Set Text Input Field Value
 
-**Identificador:** `set_text_input_field_value`
+**Identifier:** `set_text_input_field_value`
 
-Establece el texto de un [campo de entrada de texto](/elements#text-input-field), de FancyMenu o del juego.
+Establece el texto de un [campo de entrada de texto](/elements#text-input-field), tanto de FancyMenu como del juego.
 
-**Valor:** `element_identifier|||text|||force`
+**Value:** `element_identifier|||text|||force`
 
 Si `force` está establecido en `true`, el texto también cambia cuando el campo está desactivado (inactivo).
 
-### Desplazar un elemento
+### Scroll an Element
 
-**Identificador:** `scroll_scroll_area`
+**Identifier:** `scroll_scroll_area`
 
 Desplaza un [área desplazable](/scrollable-areas) o un elemento de [texto](/elements#text). Se configura en su ventana:
 
-- **Identificador del elemento que se va a desplazar**: el área o el texto que se va a desplazar.
-- **Desplazar hasta**:
-  - **Inicio** o **Final**.
-  - **Posición**: la **Posición horizontal** y la **Posición vertical** en píxeles. Deja una sin rellenar para mantenerla.
-  - **Elemento** (solo áreas): se desplaza hasta que el elemento con el **Identificador del elemento al que se va a desplazar** quede al principio.
-  - **Número de línea** (solo textos): la primera línea es `1`.
-  - **Línea con texto** (solo textos): la primera línea que contiene el **Texto de la línea**. No se distingue entre mayúsculas y minúsculas.
-- **Desplazamiento suave**: se desplaza suavemente en lugar de saltar. El desplazamiento suave debe estar activado para el elemento.
+- **Identifier of the Element to Scroll**: el área o el texto que se desplazará.
+- **Scroll To**:
+  - **Start** o **End**.
+  - **Position**: **Horizontal Position** y **Vertical Position** en píxeles. Deja uno vacío para mantenerlo como está.
+  - **Element** (solo áreas): desplaza el contenido hasta que el elemento con el **Identifier of the Element to Scroll To** quede al principio.
+  - **Line Number** (solo textos): la primera línea es la `1`.
+  - **Line with Text** (solo textos): la primera línea que contenga el **Text in the Line**. No se distingue entre mayúsculas y minúsculas.
+- **Glide There**: se desplaza suavemente en lugar de saltar. El desplazamiento suave debe estar activado para el elemento.
 
 No hace nada si el elemento no existe.
 
 ## Audio y vídeo
 
-### Pista siguiente
+### Next Track
 
-**Identificador:** `audio_next_track`
+**Identifier:** `audio_next_track`
 
 Pasa a la siguiente pista de un [elemento de audio](/elements#audio).
 
-**Valor:** el identificador del elemento de audio, por ejemplo, `menu_music`
+**Value:** el identificador del elemento de audio, por ejemplo, `menu_music`
 
-### Pista anterior
+### Previous Track
 
-**Identificador:** `audio_previous_track`
+**Identifier:** `audio_previous_track`
 
 Vuelve a la pista anterior de un [elemento de audio](/elements#audio).
 
-**Valor:** el identificador del elemento de audio
+**Value:** el identificador del elemento de audio
 
-### Establecer volumen de la pista
+### Set Track Volume
 
-**Identificador:** `set_audio_element_volume`
+**Identifier:** `set_audio_element_volume`
 
-Establece el volumen de un [elemento de audio](/elements#audio), desde `0.0` (0 %) hasta `1.0` (100 %).
+Establece el volumen de un [elemento de audio](/elements#audio), entre `0.0` (0 %) y `1.0` (100 %).
 
-**Valor:** `element_identifier:volume`, por ejemplo, `menu_music:0.5`
+**Value:** `element_identifier:volume`, por ejemplo, `menu_music:0.5`
 
-### Alternar reproducción/pausa de la pista
+### Toggle Play/Pause Track
 
-**Identificador:** `audio_toggle_play`
+**Identifier:** `audio_toggle_play`
 
-Pausa un [elemento de audio](/elements#audio) que se esté reproduciendo o reproduce uno que esté en pausa.
+Pausa un [elemento de audio](/elements#audio) que esté reproduciéndose o reproduce uno que esté en pausa.
 
-**Valor:** el identificador del elemento de audio
+**Value:** el identificador del elemento de audio
 
-### Reproducir audio
+### Play Audio
 
-**Identificador:** `play_audio`
+**Identifier:** `play_audio`
 
-Reproduce una vez un archivo de audio, que se configura en su ventana: el **Origen del audio**, el **Canal de sonido** y el **Volumen base** (hasta el 100 %).
+Reproduce un archivo de audio una vez. Se configura en su ventana: **Audio Source**, **Sound Channel** y **Base Volume** (hasta el 100 %).
 
 - FancyMenu espera hasta diez segundos a que se cargue el audio.
-- No funciona en un [temporizador](/elements#ticker) que se ejecute en segundo plano (de forma asíncrona). En su lugar, FancyMenu muestra un error.
+- No funciona en un [Ticker](/elements#ticker) que se ejecute en segundo plano (de forma asíncrona). En su lugar, FancyMenu muestra un error.
 
-[**Detener todos los audios de acciones**](#stop-all-action-audios) detiene los audios iniciados con esta acción.
+[**Stop All Action Audios**](#stop-all-action-audios) detiene los audios iniciados por esta acción.
 
-### Detener todos los audios de acciones
+### Stop All Action Audios
 
-**Identificador:** `stop_all_action_audios`
+**Identifier:** `stop_all_action_audios`
 
-Detiene todos los audios iniciados con [**Reproducir audio**](#play-audio). Los elementos de audio, los sonidos de los menús y los sonidos de los botones siguen reproduciéndose.
+Detiene todos los audios iniciados por [**Play Audio**](#play-audio). Los elementos de audio, los sonidos de menú y los sonidos de botones siguen reproduciéndose.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-### Establecer volumen del elemento de vídeo
+### Set Video Element Volume
 
-**Identificador:** `set_video_element_volume`
+**Identifier:** `set_video_element_volume`
 
-Establece el volumen de un [elemento de vídeo](/video), desde `0.0` (0 %) hasta `1.0` (100 %).
+Establece el volumen de un [elemento de vídeo](/video), entre `0.0` (0 %) y `1.0` (100 %).
 
-**Valor:** `video_element_identifier:volume`
+**Value:** `video_element_identifier:volume`
 
-### Establecer tiempo de reproducción del elemento de vídeo
+### Set Video Element Play Time
 
-**Identificador:** `set_video_element_play_time`
+**Identifier:** `set_video_element_play_time`
 
-Salta a un momento de un [elemento de vídeo](/video), en milisegundos.
+Salta a un instante de un [elemento de vídeo](/video), expresado en milisegundos.
 
-**Valor:** `video_element_identifier:time_in_ms`, por ejemplo, `intro_video:30000`
+**Value:** `video_element_identifier:time_in_ms`, por ejemplo, `intro_video:30000`
 
-### Alternar estado de pausa del elemento de vídeo
+### Toggle Video Element Paused State
 
-**Identificador:** `toggle_video_element_pause_state`
+**Identifier:** `toggle_video_element_pause_state`
 
 Pausa un [elemento de vídeo](/video) que se esté reproduciendo o reproduce uno que esté en pausa.
 
-**Valor:** el identificador del elemento de vídeo
+**Value:** el identificador del elemento de vídeo
 
-### Establecer volumen del fondo de vídeo
+### Set Video Background Volume
 
-**Identificador:** `set_video_menu_background_volume`
+**Identifier:** `set_video_menu_background_volume`
 
-Establece el volumen de un [fondo de menú de vídeo](/video), desde `0.0` (0 %) hasta `1.0` (100 %).
+Establece el volumen de un [fondo de menú de vídeo](/video), entre `0.0` (0 %) y `1.0` (100 %).
 
-**Valor:** `background_identifier:volume`
+**Value:** `background_identifier:volume`
 
 > [!NOTE]
-> Para obtener el identificador de un fondo de menú, haz clic derecho en el fondo del editor y selecciona **Copiar identificador del fondo**.
+> Para obtener el identificador de un fondo de menú, haz clic derecho en el fondo del editor y selecciona **Copy Background Identifier**.
 
-### Establecer tiempo de reproducción del fondo de vídeo
+### Set Video Background Play Time
 
-**Identificador:** `set_video_menu_background_play_time`
+**Identifier:** `set_video_menu_background_play_time`
 
-Salta a un momento de un [fondo de menú de vídeo](/video), en milisegundos.
+Salta a un instante de un [fondo de menú de vídeo](/video), expresado en milisegundos.
 
-**Valor:** `background_identifier:time_in_ms`
+**Value:** `background_identifier:time_in_ms`
 
-### Alternar estado de pausa del fondo de vídeo
+### Toggle Video Background Paused State
 
-**Identificador:** `toggle_video_menu_background_pause_state`
+**Identifier:** `toggle_video_menu_background_pause_state`
 
 Pausa un [fondo de menú de vídeo](/video) que se esté reproduciendo o reproduce uno que esté en pausa.
 
-**Valor:** el identificador del fondo del menú
+**Value:** el identificador del fondo de menú
 
 ## Mundos y servidores
 
-### Conectarse a un servidor
+### Join Server
 
-**Identificador:** `joinserver`
+**Identifier:** `joinserver`
 
 Se conecta a un servidor de Minecraft.
 
-**Valor:** `dirección` o `dirección:puerto`, por ejemplo, `play.example.net`
+**Value:** `dirección` o `dirección:puerto`, por ejemplo, `play.example.net`
 
-Si no se especifica un puerto, se usa `25565`. Si hay un mundo o servidor cargado, muestra un error. Los servidores que no están en la lista de servidores se añaden a ella.
+Si no se indica un puerto, se utiliza `25565`. Si hay un mundo o servidor cargado, se muestra un error. Los servidores que no estén en la lista de servidores se añaden a ella.
 
-### Entrar en un mundo
+### Enter World
 
-**Identificador:** `loadworld`
+**Identifier:** `loadworld`
 
 Carga un mundo de un jugador.
 
-**Valor:** el nombre de la carpeta del mundo en `saves`, por ejemplo, `Survival Island`
+**Value:** el nombre de la carpeta del mundo en `saves`, por ejemplo, `Survival Island`
 
-No hace nada si el mundo no existe. Si hay un mundo o servidor cargado, muestra un error.
+No hace nada si el mundo no existe. Si hay un mundo o servidor cargado, se muestra un error.
 
-### Entrar en el último mundo/servidor
+### Enter/Join Last World/Server
 
-**Identificador:** `join_last_world`
+**Identifier:** `join_last_world`
 
-Carga el mundo o se conecta al servidor en el que jugó el jugador por última vez.
+Carga el mundo o se conecta al servidor al que jugó el jugador por última vez.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-Si hay un mundo o servidor cargado, muestra un error. Los servidores que no están en la lista de servidores se añaden a ella.
+Si hay un mundo o servidor cargado, se muestra un error. Los servidores que no estén en la lista de servidores se añaden a ella.
 
-### Salir del mundo o del servidor
+### Leave World or Server
 
-**Identificador:** `disconnect_server_or_world`
+**Identifier:** `disconnect_server_or_world`
 
-Sale del mundo o del servidor y abre un menú.
+Sale del mundo o servidor y abre un menú.
 
-**Valor:** el [identificador de pantalla](/screen-identifiers) del menú que se va a abrir, por ejemplo, `title_screen`
+**Value:** el [identificador de pantalla](/screen-identifiers) del menú que se abrirá, por ejemplo, `title_screen`
 
-Solo funciona si hay un mundo cargado. También funciona con [interfaces gráficas personalizadas](/custom-guis). Si no se puede abrir el menú, se abre la pantalla del título.
+Solo funciona si hay un mundo cargado. También admite las [interfaces personalizadas](/custom-guis). Si no se puede abrir el menú, se abre la pantalla de título.
 
 ## Chat y comandos
 
-### Enviar mensaje/comando al chat
+### Send Chat Message/Command
 
-**Identificador:** `sendmessage`
+**Identifier:** `sendmessage`
 
-Envía un mensaje al chat o ejecuta un comando, como si lo hubiera escrito el jugador.
+Envía un mensaje de chat o ejecuta un comando, como si lo hubiera escrito el jugador.
 
-**Valor:** el mensaje o un comando que empiece por `/`, por ejemplo, `/spawn`
+**Value:** el mensaje o un comando con `/`, por ejemplo, `/spawn`
 
-### Ejecutar comando como servidor integrado
+### Execute Command As Integrated Server
 
-**Identificador:** `execute_command_as_integrated_server`
+**Identifier:** `execute_command_as_integrated_server`
 
-En un mundo de un jugador, ejecuta un comando como servidor, independientemente de los permisos del jugador o de si los trucos están activados.
+Ejecuta un comando en el modo de un jugador como servidor, independientemente de los permisos del jugador o de si los trucos están activados.
 
-**Valor:** el comando, por ejemplo, `/give @p minecraft:diamond 1`
+**Value:** el comando, por ejemplo, `/give @p minecraft:diamond 1`
 
 > [!WARNING]
-> Solo funciona en un mundo de un jugador que no esté abierto a la LAN. En cualquier otro caso, no hace nada.
+> Solo funciona en el modo de un jugador si el mundo no está abierto a la LAN. En cualquier otro caso, no hace nada.
 
-### Pegar en el chat
+### Paste to Chat
 
-**Identificador:** `paste_to_chat`
+**Identifier:** `paste_to_chat`
 
-Introduce texto en el campo de entrada del chat mientras hay un mundo cargado. Si el chat no está abierto, lo abre con el texto.
+Introduce texto en el campo de entrada del chat cuando hay un mundo cargado. Si el chat no está abierto, lo abre con el texto.
 
-**Valor:** `true:text` añade el texto a lo que ya está escrito; `false:text` lo sustituye
+**Value:** `true:text` añade el texto a lo que ya esté escrito; `false:text` lo reemplaza
 
-### Mostrar en el chat [del lado del cliente]
+### Display In Chat [Client-Side]
 
-**Identificador:** `display_in_chat_client_side`
+**Identifier:** `display_in_chat_client_side`
 
 Muestra un mensaje de chat que solo ve este jugador. No se envía nada al servidor.
 
-**Valor:** el texto, con [códigos de formato](/text-formatting#minecraft-text-formatting) o en formato JSON de componentes de texto de Minecraft, por ejemplo, `&a¡Bienvenido de nuevo!`
+**Value:** el texto, con [códigos de formato](/text-formatting#minecraft-text-formatting) o en formato JSON de componentes de texto de Minecraft, por ejemplo, `&a¡Bienvenido de nuevo!`
 
 No hace nada si no hay ningún mundo cargado.
 
 ## Variables y listas
 
-### Establecer valor de variable (variable de FM)
+### Set Variable Value (FM Variable)
 
-**Identificador:** `set_variable`
+**Identifier:** `set_variable`
 
 Establece una [variable](/variables).
 
-**Valor:** `nombre_variable:valor`, por ejemplo, `coins:100`
+**Value:** `variable_name:value`, por ejemplo, `coins:100`
 
 - Solo el primer `:` separa el nombre del valor.
 - Las [variables de lista](/variables#text-and-list-variables) siguen siendo listas: una matriz JSON como `["a","b"]` se convierte en sus elementos; cualquier otro texto se convierte en su único elemento, y el texto vacío vacía la lista.
 
-### Eliminar variable (variable de FM)
+### Delete Variable (FM Variable)
 
-**Identificador:** `delete_variable`
+**Identifier:** `delete_variable`
 
-Elimina por completo una [variable](/variables). Las demás variables se conservan. Para vaciarla sin eliminarla, usa [**Establecer valor de variable (variable de FM)**](#set-variable-value-fm-variable).
+Elimina por completo una [variable](/variables). Las demás variables se conservan. Para vaciarla sin eliminarla, usa [**Set Variable Value (FM Variable)**](#set-variable-value-fm-variable).
 
-**Valor:** el nombre de la variable
+**Value:** el nombre de la variable
 
-### Borrar todas las variables (variable de FM)
+### Clear All Variables (FM Variable)
 
-**Identificador:** `clear_variables`
+**Identifier:** `clear_variables`
 
-Elimina todas las [variables](/variables), tanto de texto como de lista.
+Elimina todas las [variables](/variables), tanto las de texto como las de lista.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-### Añadir a la lista (variable de FM)
+### Add to List (FM Variable)
 
-**Identificador:** `add_to_list`
+**Identifier:** `add_to_list`
 
 Añade un elemento a una [variable de lista](/variables#list-actions).
 
-- **Variable de lista**: el nombre de la lista. Si todavía no existe ninguna variable con ese nombre, la acción crea la lista.
-- **Nuevo elemento**: el texto del elemento.
-- **Índice (opcional)**: dónde se añade el elemento. Si se deja vacío, se añade al final. Los elementos a partir de esa posición se desplazan una posición.
-- **Omitir si ya está en la lista**: no añade nada si la lista ya contiene un elemento con el mismo texto. **Ignorar mayúsculas y minúsculas** hace que `Apple` coincida con `apple`.
+- **List Variable**: el nombre de la lista. Si aún no existe ninguna variable con ese nombre, la acción crea la lista.
+- **New Entry**: el texto del elemento.
+- **Index (Optional)**: la posición del elemento. Si se deja vacío, se añade al final. Los elementos que haya a partir de esa posición se desplazan una posición.
+- **Skip If Already in List**: no añade nada si la lista ya contiene un elemento con el mismo texto. **Ignore Case** hace que `Apple` y `apple` coincidan.
 
-### Establecer elemento de la lista (variable de FM)
+### Set List Entry (FM Variable)
 
-**Identificador:** `set_list_entry`
+**Identifier:** `set_list_entry`
 
-Sustituye el elemento del **Índice** indicado de una [variable de lista](/variables#list-actions) por un **Nuevo valor**. No hace nada si la lista no tiene ningún elemento en esa posición.
+Sustituye el elemento de una [variable de lista](/variables#list-actions) situado en el **Index** indicado por el **New Value**. No hace nada si la lista no tiene ningún elemento en esa posición.
 
-### Quitar de la lista (variable de FM)
+### Remove from List (FM Variable)
 
-**Identificador:** `remove_from_list`
+**Identifier:** `remove_from_list`
 
-Quita elementos de una [variable de lista](/variables#list-actions). **Quitar** permite elegir cuáles:
+Elimina elementos de una [variable de lista](/variables#list-actions). **Remove** permite elegir cuáles:
 
-- **Elemento en el índice**: el elemento que ocupa un índice determinado.
-- **Primera coincidencia**: el primer elemento cuyo texto coincide exactamente con el **Valor que se va a quitar**.
-- **Todas las coincidencias**: todos los elementos que coincidan.
+- **Entry at Index**: el elemento de un índice concreto.
+- **First Match**: el primer elemento que coincida exactamente con el **Value to Remove**.
+- **All Matches**: todos los elementos que coincidan.
 
-**Ignorar mayúsculas y minúsculas** hace que `Apple` coincida con `apple`.
+**Ignore Case** hace que `Apple` y `apple` coincidan.
 
-### Vaciar lista (variable de FM)
+### Clear List (FM Variable)
 
-**Identificador:** `clear_list`
+**Identifier:** `clear_list`
 
-Quita todos los elementos de una [variable de lista](/variables#list-actions). La lista vacía se conserva.
+Elimina todos los elementos de una [variable de lista](/variables#list-actions). La lista vacía se conserva.
 
-### Establecer lista (variable de FM)
+### Set List (FM Variable)
 
-**Identificador:** `set_list`
+**Identifier:** `set_list`
 
-Sustituye todos los elementos de una [variable de lista](/variables#list-actions). **Obtener elementos de** permite elegir de dónde proceden:
+Reemplaza todos los elementos de una [variable de lista](/variables#list-actions). **Entries From** permite elegir de dónde proceden:
 
-- **Dividir texto**: divide el **Texto que se va a dividir** por el **Separador**, por ejemplo, `,`. Si el separador está vacío, divide el texto por saltos de línea. **Recortar elementos** elimina los espacios del principio y del final, y **Omitir elementos vacíos** excluye los elementos vacíos.
-- **Matriz JSON**: usa los elementos de una matriz como `["Diamonds","Emeralds"]` o `$$other_list` para copiar otra lista. Cualquier otro texto se convierte en el único elemento y el texto vacío vacía la lista.
+- **Split Text**: divide el **Text to Split** usando el **Separator**, por ejemplo, `,`. Si el separador está vacío, divide por saltos de línea. **Trim Entries** elimina los espacios al principio y al final de cada elemento; **Skip Empty Entries** omite los elementos vacíos.
+- **JSON Array**: usa los elementos de una matriz como `["Diamonds","Emeralds"]`, o `$$other_list` para copiar otra lista. Cualquier otro texto se convierte en el único elemento y el texto vacío vacía la lista.
 
 La ventana muestra una vista previa de los elementos.
 
-### Ordenar lista (variable de FM)
+### Arrange List (FM Variable)
 
-**Identificador:** `arrange_list`
+**Identifier:** `arrange_list`
 
-Cambia el orden de una [variable de lista](/variables#list-actions). **Orden**:
+Cambia el orden de una [variable de lista](/variables#list-actions). **Arrangement**:
 
-- **Orden alfabético A-Z** y **Orden alfabético Z-A**: ordena alfabéticamente.
-- **Números, de menor a mayor** y **Números, de mayor a menor**: ordena por número. Los elementos que no sean números se colocan al final.
-- **Orden inverso**: el último elemento pasa a ser el primero.
-- **Aleatorio**: establece un orden aleatorio.
-- **Eliminar duplicados**: conserva solo la primera aparición de cada valor.
+- **Sort A–Z** y **Sort Z–A**: ordena alfabéticamente.
+- **Numbers, Smallest First** y **Numbers, Biggest First**: ordena por valor numérico. Los elementos que no sean números se colocan al final.
+- **Reverse Order**: el último elemento pasa a ser el primero.
+- **Shuffle**: orden aleatorio.
+- **Remove Duplicates**: conserva solo la primera aparición de cada valor.
 
-En todas las acciones de lista, el índice del primer elemento es `0` y `-1` corresponde al último. El nombre de la lista puede contener marcadores de posición y, si se antepone `$$`, la acción usa el valor de esa variable como nombre de la lista. Si una variable de texto tiene un valor, se conserva tal cual y la acción escribe un aviso en el registro del juego.
+En todas las acciones de listas, el primer elemento tiene el índice `0` y `-1` corresponde al último. El nombre de la lista puede contener marcadores de posición y, si se antepone `$$`, la acción usa el valor de esa variable como nombre de la lista. Las variables de texto que tengan un valor se mantienen tal cual y la acción escribe un aviso en el registro del juego.
 
-## Web y redes
+## Web y conexiones
 
-### Abrir URL en el navegador
+### Open URL in Browser
 
-**Identificador:** `openlink`
+**Identifier:** `openlink`
 
-Abre un enlace en el navegador predeterminado sin pedir confirmación.
+Abre un sitio web en el navegador predeterminado o redacta un correo nuevo en la aplicación de correo predeterminada, sin pedir confirmación.
 
-**Valor:** el enlace, por ejemplo, `https://discord.gg/example`
+**Value:** el enlace, por ejemplo, `https://discord.gg/example`
 
-Usa únicamente enlaces de confianza.
+- Los enlaces a sitios web empiezan por `https://` o `http://`.
+- Los enlaces de correo empiezan por `mailto:` y pueden rellenar los campos `to`, `cc`, `bcc`, `subject` y `body`, por ejemplo, `mailto:feedback@example.com?subject=Modpack%20Feedback`. `%20` representa un espacio.
 
-### Enviar solicitud HTTP
+Utiliza únicamente enlaces en los que confíes.
 
-**Identificador:** `send_http_request`
+### Send HTTP Request
+
+**Identifier:** `send_http_request`
 
 Envía una solicitud web en segundo plano. Puede escribir la respuesta en el registro del juego o guardarla en una variable.
 
-| Ajuste | Qué hace |
+| Ajuste | Función |
 |---|---|
 | URL | La dirección HTTP o HTTPS. |
-| Método | `GET`, `POST`, `PUT`, `DELETE`, `PATCH`, `HEAD` u `OPTIONS`. |
-| Cuerpo | Los datos que se van a enviar. No se envía con `GET` ni `HEAD`. |
-| Tipo de contenido | El `Content-Type` del cuerpo, por ejemplo, `application/json`. |
-| Tiempo de espera | El tiempo en segundos que se espera a que se establezca la conexión y llegue la respuesta. |
-| Registrar respuesta | Escribe la respuesta en el registro del juego. |
-| Variable de respuesta | Guarda la respuesta en esta variable cuando llega. |
-| Respuesta en una sola línea | Elimina los saltos de línea de la respuesta antes de guardarla. |
-| Autenticación | Ninguna, Basic, Bearer o clave de API. |
-| Cabeceras | Cabeceras adicionales de la solicitud. |
+| Method | `GET`, `POST`, `PUT`, `DELETE`, `PATCH`, `HEAD` u `OPTIONS`. |
+| Body | Los datos que se enviarán. No se envían con `GET` ni `HEAD`. |
+| Content type | El `Content-Type` del cuerpo, por ejemplo, `application/json`. |
+| Timeout | Segundos que se esperará a la conexión y a la respuesta. |
+| Log response | Escribe la respuesta en el registro del juego. |
+| Response variable | Guarda la respuesta en esta variable cuando llegue. |
+| Single-line response | Elimina los saltos de línea de la respuesta antes de guardarla. |
+| Authentication | Ninguna, Basic, Bearer o clave de API. |
+| Headers | Encabezados adicionales de la solicitud. |
 
-La acción siguiente no espera a que llegue la respuesta. Los errores de respuesta también se registran y se guardan. No incluyas contraseñas ni tokens de acceso en la acción: cualquiera que tenga el diseño podrá leerlos.
+La acción siguiente no espera a que llegue la respuesta. Las respuestas de error también se registran y se guardan. No incluyas contraseñas ni tokens de acceso en la acción: cualquier persona con acceso al diseño puede leerlos.
 
-### Enviar datos de FM al servidor
+### Send FM Data To Server
 
-**Identificador:** `send_fm_data_to_server`
+**Identifier:** `send_fm_data_to_server`
 
 Envía [datos de FM](/fm-data) al servidor, que también debe tener FancyMenu.
 
-**Valor:** `data_identifier||data`
+**Value:** `data_identifier||data`
 
-### Conectarse a un servidor remoto
+### Connect To Remote Server
 
-**Identificador:** `connect_to_remote_server`
+**Identifier:** `connect_to_remote_server`
 
-Se conecta a un servidor remoto o utiliza una conexión que ya esté abierta.
+Se conecta a un servidor remoto o utiliza la conexión que ya esté abierta.
 
-**Valor:** la dirección del servidor, por ejemplo, `wss://example.com/ws`
+**Value:** la dirección del servidor, por ejemplo, `wss://example.com/ws`
 
-Consulta [Comunicación con servidores remotos](/remote-server-communication#url-modes) para ver las direcciones compatibles.
+Consulta [Comunicación con servidores remotos](/remote-server-communication#url-modes) para conocer las direcciones compatibles.
 
-### Enviar datos a un servidor remoto
+### Send Data To Remote Server
 
-**Identificador:** `send_data_to_remote_server`
+**Identifier:** `send_data_to_remote_server`
 
 Envía texto a un servidor remoto y se conecta primero si es necesario.
 
-**Valor:** `server_address||data`
+**Value:** `server_address||data`
 
-### Cerrar conexión con un servidor remoto
+### Close Remote Server Connection
 
-**Identificador:** `close_remote_server_connection`
+**Identifier:** `close_remote_server_connection`
 
 Cierra una conexión con un servidor remoto.
 
-**Valor:** su ID de solicitud, que suele ser `$$request_id` de [**Al conectarse a un servidor remoto**](/listeners#on-remote-server-connected)
+**Value:** su ID de solicitud, normalmente `$$request_id` de [**On Remote Server Connected**](/listeners#on-remote-server-connected)
 
-### Cerrar todas las conexiones con servidores remotos
+### Close All Remote Server Connections
 
-**Identificador:** `close_all_remote_server_connections`
+**Identifier:** `close_all_remote_server_connections`
 
 Cierra todas las conexiones con servidores remotos que haya abierto FancyMenu.
 
-**Valor:** ninguno
+**Value:** ninguno
 
 ## Archivos
 
-### Crear archivo en la carpeta del juego
+Las acciones de archivos solo funcionan dentro de la carpeta del juego (la carpeta de la instancia). Las rutas que empiezan por `.minecraft/` utilizan la carpeta `.minecraft` predeterminada, que puede ser distinta.
 
-**Identificador:** `create_file_in_game_dir`
+Para proteger los equipos de los jugadores:
 
-Crea un archivo vacío. También crea las carpetas que falten. Si el archivo ya existe, lo deja tal cual.
+- Las acciones de archivos solo crean archivos de datos, como configuraciones, imágenes, archivos de audio y de texto.
+- En la carpeta `mods`, las acciones de archivos solo cambian el nombre de los archivos.
+- Los archivos del launcher y de la propia instalación de Minecraft se pueden leer, pero no modificar.
+- Algunas carpetas del launcher y del cargador de mods están restringidas.
 
-**Valor:** la ruta del archivo, por ejemplo, `config/mymodpack/first_start.txt`
+Cuando FancyMenu bloquea una acción, muestra al jugador un aviso con lo que se ha bloqueado y el motivo.
 
-Todas las acciones de archivos solo funcionan dentro de la carpeta del juego (la carpeta de la instancia). Las rutas que empiezan por `.minecraft/` utilizan la carpeta `.minecraft` predeterminada, que puede ser otra distinta.
+### Create File in Game Directory
 
-### Eliminar archivo/carpeta de la carpeta del juego
+**Identifier:** `create_file_in_game_dir`
 
-**Identificador:** `delete_file_in_game_dir`
+Crea un archivo vacío. También crea las carpetas que falten. Si el archivo ya existe, lo deja como está.
+
+**Value:** la ruta del archivo, por ejemplo, `config/mymodpack/first_start.txt`
+
+### Delete File/Folder in Game Directory
+
+**Identifier:** `delete_file_in_game_dir`
 
 Elimina un archivo o una carpeta con todo su contenido.
 
-**Valor:** la ruta, por ejemplo, `config/mymodpack/cache.txt`
+**Value:** la ruta, por ejemplo, `config/mymodpack/cache.txt`
 
-Si la ruta termina en `*`, por ejemplo, `config/downloads/*`, elimina todos los archivos que haya directamente en esa carpeta, pero conserva la carpeta y las subcarpetas.
+Si termina en `*`, como `config/downloads/*`, elimina todos los archivos directamente dentro de esa carpeta, pero conserva la carpeta y las subcarpetas.
 
-### Copiar archivo/carpeta en la carpeta del juego
+### Copy File/Folder in Game Directory
 
-**Identificador:** `copy_file_in_game_dir`
+**Identifier:** `copy_file_in_game_dir`
 
 Copia un archivo o una carpeta con todo su contenido.
 
-**Valor:** `origen||destino`, por ejemplo, `config/presets/default.json||config/mymod/settings.json`
+**Value:** `source||destination`, por ejemplo, `config/presets/default.json||config/mymod/settings.json`
 
-- Si el origen termina en `*`, por ejemplo, `config/presets/*||config/mymod/`, copia todos los archivos que haya directamente en esa carpeta, pero no las subcarpetas. En ese caso, el destino es una carpeta y se crea si es necesario.
+- Si la ruta de origen termina en `*`, como `config/presets/*||config/mymod/`, copia todos los archivos que haya directamente en esa carpeta, pero no las subcarpetas. En ese caso, el destino debe ser una carpeta y se crea si hace falta.
 - No se sobrescribe nada: si el destino ya existe, la acción falla.
 
-### Mover archivo/carpeta en la carpeta del juego
+### Move File/Folder in Game Directory
 
-**Identificador:** `move_file_in_game_dir`
+**Identifier:** `move_file_in_game_dir`
 
 Mueve un archivo o una carpeta con todo su contenido.
 
-**Valor:** `origen||destino`
+**Value:** `source||destination`
 
-Si el origen termina en `*`, funciona igual que en [**Copiar archivo/carpeta en la carpeta del juego**](#copy-filefolder-in-game-directory). No se sobrescribe nada.
+El `*` al final de la ruta de origen funciona igual que en [**Copy File/Folder in Game Directory**](#copy-filefolder-in-game-directory). No se sobrescribe nada.
 
-### Cambiar nombre de archivo/carpeta en la carpeta del juego
+### Rename File/Folder in Game Directory
 
-**Identificador:** `rename_file_in_game_dir`
+**Identifier:** `rename_file_in_game_dir`
 
-Cambia el nombre de un archivo o una carpeta. La acción falla si ya existe algo con el nuevo nombre.
+Cambia el nombre de un archivo o una carpeta. La acción falla si ya existe algo con el nombre nuevo.
 
-**Valor:** `ruta||nuevo_nombre`, por ejemplo, `config/mymod/old_name.txt||new_name.txt`
+**Value:** `path||new_name`, por ejemplo, `config/mymod/old_name.txt||new_name.txt`
 
-### Descargar archivo a la carpeta del juego
+Para desactivar un mod, añade `.disabled` al final del nombre del archivo:
 
-**Identificador:** `download_file_to_game_dir`
+```
+mods/examplemod-1.0.jar||examplemod-1.0.jar.disabled
+```
+
+### Download File to Game Directory
+
+**Identifier:** `download_file_to_game_dir`
 
 Descarga un archivo en una carpeta, en segundo plano.
 
-**Valor:** `url||carpeta_destino`, por ejemplo, `https://example.com/pack.zip||downloads`
+**Value:** `url||target_folder`, por ejemplo, `https://example.com/pack.zip||downloads`
 
-- La segunda parte debe ser una carpeta, no un nombre de archivo. FancyMenu obtiene el nombre de la descarga o del enlace.
+- La segunda parte debe ser una carpeta, no el nombre de un archivo. FancyMenu obtiene el nombre de la descarga o del enlace.
 - Si ya existe un archivo con el mismo nombre, se sobrescribe.
-- [**Al descargar un archivo mediante una acción**](/listeners#on-file-downloaded-via-action) se ejecuta cuando la descarga termina o falla. Si se completa correctamente, `$$target_file_path` contiene la ruta del archivo guardado.
+- [**On File Downloaded via Action**](/listeners#on-file-downloaded-via-action) se ejecuta cuando la descarga termina o falla. Si se realiza correctamente, `$$target_file_path` contiene la ruta del archivo guardado.
 
-### Extraer archivo ZIP en la carpeta del juego
+### Extract ZIP File In Game Directory
 
-**Identificador:** `extract_zip_file_in_game_dir`
+**Identifier:** `extract_zip_file_in_game_dir`
 
 Extrae un archivo ZIP en una carpeta, en segundo plano.
 
-**Valor:** `ruta_zip||carpeta_destino`, por ejemplo, `downloads/pack.zip||resourcepacks/MyPack`
+**Value:** `zip_path||target_folder`, por ejemplo, `downloads/pack.zip||resourcepacks/MyPack`
 
-Los archivos con el mismo nombre se sustituyen y no se crea ninguna carpeta adicional con el nombre del ZIP. [**Al extraer un ZIP mediante una acción**](/listeners#on-zip-extracted-via-action) se ejecuta cuando termina. Extrae únicamente archivos ZIP de confianza.
+Los archivos con el mismo nombre se reemplazan y no se crea ninguna carpeta adicional con el nombre del ZIP. [**On ZIP Extracted via Action**](/listeners#on-zip-extracted-via-action) se ejecuta cuando termina la extracción. Extrae únicamente archivos ZIP en los que confíes.
 
-### Abrir archivo/carpeta de la carpeta del juego
+### Open File/Folder In Game Directory
 
-**Identificador:** `open_file_folder_in_game_dir`
+**Identifier:** `open_file_folder_in_game_dir`
 
-Abre un archivo o una carpeta con el programa que el sistema tenga asociado.
+Abre una carpeta en el gestor de archivos o un archivo con el programa que el sistema tenga asociado.
 
-**Valor:** la ruta, por ejemplo, `screenshots`
+**Value:** la ruta, por ejemplo, `screenshots`
 
-### Escribir archivo en la carpeta del juego
+Puede abrir carpetas y los siguientes tipos de archivo:
 
-**Identificador:** `write_file_in_game_dir`
+| Tipo | Extensiones |
+|---|---|
+| Imágenes | `png`, `apng`, `jpg`, `jpeg`, `jpe`, `jfif`, `gif`, `bmp`, `webp`, `tif`, `tiff`, `ico`, `avif`, `heic`, `heif`, `tga` |
+| Audio | `mp3`, `ogg`, `oga`, `opus`, `wav`, `flac`, `m4a`, `aac`, `aif`, `aiff`, `mid`, `midi` |
+| Vídeo | `mp4`, `m4v`, `webm`, `mkv`, `mov`, `avi`, `ogv`, `mpg`, `mpeg` |
+| Texto y configuraciones | `txt`, `log`, `json`, `json5`, `jsonc`, `md`, `toml`, `yml`, `yaml`, `properties`, `cfg`, `conf`, `ini`, `mcmeta`, `lang`, `snbt`, `mcfunction`, `fsh`, `vsh`, `glsl` |
 
-Escribe texto en un archivo. El archivo y sus carpetas se crean si es necesario.
+Durante los 10 segundos posteriores a la apertura, las acciones de archivos no pueden modificar, mover ni eliminar el archivo abierto ni las carpetas que lo contienen.
 
-**Valor:** `ruta|||texto|||añadir_al_final`, por ejemplo, `config/mymodpack/log.txt|||Se ha conectado al servidor\n|||true`
+### Write File in Game Directory
 
-`\n` inicia una nueva línea. Si `append` está establecido en `true`, añade el texto al final del archivo; si está establecido en `false`, sustituye su contenido.
+**Identifier:** `write_file_in_game_dir`
 
-### Seleccionar archivo del sistema
+Escribe texto en un archivo. El archivo y las carpetas que lo contengan se crean si hace falta.
 
-**Identificador:** `select_file_to_game_dir`
+**Value:** `path|||text|||append`, por ejemplo, `config/mymodpack/log.txt|||Me he conectado al servidor\n|||true`
 
-Abre el selector de archivos del sistema y copia el archivo seleccionado en la carpeta del juego.
+`\n` inicia una nueva línea. Si `append` está establecido en `true`, el texto se añade al final del archivo; si está en `false`, reemplaza su contenido.
 
-**Valor:** `ruta_destino|||nombre_filtro|||extensiones|||sobrescribir`, por ejemplo, `config/fancymenu/assets/background.png|||Images|||png;jpg|||true`
+### Select File from System
+
+**Identifier:** `select_file_to_game_dir`
+
+Abre el selector de archivos del sistema y copia el archivo elegido en la carpeta del juego.
+
+**Value:** `target_path|||filter_name|||extensions|||overwrite`, por ejemplo, `config/fancymenu/assets/background.png|||Imágenes|||png;jpg|||true`
 
 - `target_path` es la ruta completa de la copia, incluido el nombre del archivo.
-- Separa las extensiones con `;` o `,`. Si no especificas extensiones, se puede seleccionar cualquier archivo.
+- Separa las extensiones con `;` o `,`. Si no indicas ninguna extensión, se puede seleccionar cualquier archivo.
 - Si `overwrite` está establecido en `false`, la acción falla si el archivo ya existe.
 
-[**Al seleccionar un archivo**](/listeners#on-file-selected) se ejecuta cuando se copia el archivo, se cancela el selector o se produce algún error.
+[**On File Selected**](/listeners#on-file-selected) se ejecuta cuando se copia el archivo, se cancela el selector o se produce un error.
 
 ## El juego y FancyMenu
 
-### Salir de Minecraft
+### Quit Minecraft
 
-**Identificador:** `quitgame`
+**Identifier:** `quitgame`
 
 Cierra el juego.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-### Establecer opción de Minecraft
+### Set Minecraft Option
 
-**Identificador:** `edit_minecraft_option`
+**Identifier:** `edit_minecraft_option`
 
 Cambia una opción de Minecraft, como la distancia de renderizado o la escala de la interfaz.
 
-**Valor:** `nombre_opción:valor`, por ejemplo, `renderDistance:12`
+**Value:** `option_name:value`, por ejemplo, `renderDistance:12`
 
-Consulta [Opciones de Minecraft](/minecraft-options) para ver los nombres de las opciones.
+Consulta [Opciones de Minecraft](/minecraft-options) para conocer los nombres de las opciones.
 
-### Imitar una tecla
+### Mimic Keybind
 
-**Identificador:** `mimic_keybind`
+**Identifier:** `mimic_keybind`
 
-Pulsa una tecla de Minecraft, como la de saltar o agacharse, y puede mantenerla pulsada.
+Pulsa una tecla asignada de Minecraft, como saltar o agacharse, y puede mantenerla pulsada.
 
-**Valor:** `tecla|||mantener|||duración_ms`, por ejemplo, `key.jump|||false|||1000`
+**Value:** `keybind|||hold|||duration_ms`, por ejemplo, `key.jump|||false|||1000`
 
-| Parte | Qué es |
+| Parte | Descripción |
 |---|---|
-| `keybind` | El ID de la tecla, por ejemplo, `key.jump` o `key.sneak`. |
+| `keybind` | El ID de la tecla asignada, como `key.jump` o `key.sneak`. |
 | `hold` | `true` mantiene la tecla pulsada; `false` la pulsa una vez. |
-| `duration_ms` | Cuánto tiempo se mantiene pulsada, en milisegundos. Si se omite, se usa `1000`. |
+| `duration_ms` | El tiempo que se mantiene pulsada, en milisegundos. Si se omite, se utiliza `1000`. |
 
-### Gestionar paquete de recursos
+### Manage Resource Pack
 
-**Identificador:** `manage_resource_pack`
+**Identifier:** `manage_resource_pack`
 
 Activa o desactiva un paquete de recursos. Se configura en su ventana:
 
-- **Paquete de recursos de destino**: el nombre del paquete tal como aparece en la pantalla Paquetes de recursos. No se distingue entre mayúsculas y minúsculas.
-- **Modo de acción**: **Activar**, **Desactivar** o **Alternar**.
-- **Recargar recursos**: recarga los paquetes de recursos justo después del cambio. Desactiva esta opción para recargarlos más tarde, por ejemplo, con [**Recargar paquetes de recursos**](#reload-resource-packs).
+- **Target Resource Pack**: el nombre del paquete tal como aparece en la pantalla de paquetes de recursos. No se distingue entre mayúsculas y minúsculas.
+- **Action Mode**: **Enable**, **Disable** o **Toggle**.
+- **Reload Resources**: vuelve a cargar los paquetes de recursos justo después del cambio. Desactívalo para recargarlos más tarde, por ejemplo, con [**Reload Resource Packs**](#reload-resource-packs).
 
-No se pueden desactivar los paquetes que necesita el juego.
+No se pueden desactivar los paquetes que el juego necesita.
 
-### Recargar paquetes de recursos
+### Reload Resource Packs
 
-**Identificador:** `reload_resource_packs`
+**Identifier:** `reload_resource_packs`
 
-Recarga los paquetes de recursos, como `F3 + T`. Durante los cinco segundos posteriores a una recarga, la acción no hace nada, para evitar que se repita una y otra vez.
+Vuelve a cargar los paquetes de recursos, como con `F3 + T`. Durante los cinco segundos posteriores a la recarga, la acción no hace nada, para evitar que se vuelva a cargar repetidamente.
 
-**Valor:** ninguno
+**Value:** ninguno
 
-### Recargar FancyMenu
+### Reload FancyMenu
 
-**Identificador:** `reloadmenu`
+**Identifier:** `reloadmenu`
 
-Vuelve a cargar los diseños, las [interfaces gráficas personalizadas](/custom-guis), los [panoramas](/panoramas), las [presentaciones](/slideshows), los ajustes y los archivos de FancyMenu. No vuelve a cargar los paquetes de recursos.
+Vuelve a cargar los diseños, las [interfaces personalizadas](/custom-guis), los [panoramas](/panoramas), las [presentaciones](/slideshows), los ajustes y los archivos de FancyMenu. No vuelve a cargar los paquetes de recursos.
 
-**Valor:** ninguno
+**Value:** ninguno
 
 > [!WARNING]
-> La recarga tarda un momento. Úsala en un botón, nunca en un [temporizador](/elements#ticker) ni en una [escucha](/listeners) que se ejecute a menudo.
+> La recarga tarda un momento. Úsala en un botón, nunca en un [Ticker](/elements#ticker) ni en un [listener](/listeners) que se ejecute con frecuencia.
 
-### Iniciar programador
+### Start Scheduler
 
-**Identificador:** `start_scheduler`
+**Identifier:** `start_scheduler`
 
 Inicia un [programador](/schedulers).
 
-**Valor:** el identificador del programador
+**Value:** el identificador del programador
 
-### Detener programador
+### Stop Scheduler
 
-**Identificador:** `stop_scheduler`
+**Identifier:** `stop_scheduler`
 
 Detiene un [programador](/schedulers).
 
-**Valor:** el identificador del programador
+**Value:** el identificador del programador
 
-### Copiar texto al portapapeles
+### Copy Text to Clipboard
 
-**Identificador:** `copytoclipboard`
+**Identifier:** `copytoclipboard`
 
-Copia texto al portapapeles.
+Copia texto en el portapapeles.
 
-**Valor:** el texto, por ejemplo, `play.example.net`
+**Value:** el texto, por ejemplo, `play.example.net`
 
-### Escribir en el registro del juego
+### Print to Game Log
 
-**Identificador:** `print_to_log`
+**Identifier:** `print_to_log`
 
 Escribe una línea en el registro del juego. Es útil para averiguar qué hace un script.
 
-**Valor:** el texto
+**Value:** el texto

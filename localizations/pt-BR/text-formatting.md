@@ -3,26 +3,26 @@ title: Formatação de texto
 description: >-
   Como formatar texto com Markdown, códigos de formatação do Minecraft e
   componentes de texto.
-sourceBlobSha: c6ddde5939e929b3d4c04541f0b104ee6ee795bc
+sourceBlobSha: 8503c1b1c5e6c16cd0f79430cedd830ec339dd24
 ---
 # Formatação de texto
 
 O FancyMenu oferece três maneiras de formatar texto:
 
 - **Markdown** para [elementos de Texto e Dica](/text-in-menus): títulos, listas, cores, imagens, tabelas e muito mais.
-- **Códigos de formatação do Minecraft**, como `&c`, para aplicar cores rapidamente. Eles funcionam em quase todos os campos de texto, inclusive em textos Markdown.
+- **Códigos de formatação do Minecraft**, como `&c`, para aplicar cores rapidamente. Eles funcionam em quase todos os campos de texto, inclusive no texto em Markdown.
 - **Componentes de texto do Minecraft** para rótulos de botões e controles deslizantes.
 
 > [!TIP]
-> Esta página explica *como escrever* texto formatado. Para aprender a adicionar texto aos seus menus, mudar sua aparência ou fazê-lo rolar, consulte [Texto nos menus](/text-in-menus).
+> Esta página trata de *como escrever* texto formatado. Para saber como adicionar texto aos menus, mudar sua aparência ou fazê-lo rolar, veja [Texto nos menus](/text-in-menus).
 
 <img width="800" alt="Markdown em um elemento de Texto" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/markdown_showcase.png?raw=true">
 
 # Markdown
 
-O Markdown formata o texto com alguns caracteres especiais ao redor dele. Por exemplo, `**negrito**` vira texto em **negrito**.
+O Markdown formata texto usando alguns caracteres especiais ao redor dele. Por exemplo, `**negrito**` transforma o texto em **negrito**.
 
-O Markdown funciona em [elementos de Texto](/elements#text) e [elementos de Dica](/elements#tooltip). Os caracteres que você escreve determinam *o que* algo é (um título, uma lista, uma citação). A [aparência](/text-in-menus#looks-and-styles) do elemento define como ele fica, como suas cores e seus tamanhos.
+O Markdown funciona em [elementos de Texto](/elements#text) e [elementos de Dica](/elements#tooltip). Os caracteres que você escreve determinam *o que* algo é (um título, uma lista, uma citação). A [aparência](/text-in-menus#looks-and-styles) do elemento determina como ele fica, como suas cores e seus tamanhos.
 
 ## Visão geral rápida
 
@@ -31,7 +31,7 @@ O Markdown funciona em [elementos de Texto](/elements#text) e [elementos de Dica
 | `**negrito**` ou `__negrito__` | Texto em negrito |
 | `*itálico*` ou `_itálico_` | Texto em itálico |
 | `++sublinhado++` | Texto sublinhado |
-| `~~riscado~~` | Texto riscado |
+| `~~riscado~~` | Texto tachado |
 | `` `código` `` | Código em linha |
 | `[Abrir site](https://example.com)` | Um link clicável |
 | `%#ff5555%texto vermelho%#%` | Texto colorido |
@@ -49,14 +49,14 @@ O Markdown funciona em [elementos de Texto](/elements#text) e [elementos de Dica
 | **Negrito** | `**texto**` ou `__texto__` |
 | **Itálico** | `*texto*` ou `_texto_` |
 | **Sublinhado** | `++texto++` |
-| **Tachado** | `~~texto~~` (também funciona usar um único `~` de cada lado) |
+| **Tachado** | `~~texto~~` (um único `~` de cada lado também funciona) |
 
-Você pode combinar estilos, como em `***negrito e itálico***`.
+É possível combinar estilos, como em `***negrito e itálico***`.
 
-Sublinhados únicos dentro de palavras continuam sendo sublinhados normais; assim, `meu_layout_legal` não fica em itálico. Nomes como `C++` também permanecem como estão.
+Sublinhados isolados dentro das palavras continuam sendo sublinhados normais. Assim, `meu_layout_legal` não fica em itálico. Nomes como `C++` também permanecem como estão.
 
 > [!TIP]
-> No editor de texto, selecione um trecho e pressione `Ctrl + B`, `Ctrl + I` ou `Ctrl + U` (`Cmd` no macOS) para deixá-lo em negrito, itálico ou sublinhado. Consulte [Atalhos de formatação](/text-in-menus#formatting-shortcuts).
+> No editor de texto, selecione um trecho e pressione `Ctrl + B`, `Ctrl + I` ou `Ctrl + U` (`Cmd` no macOS) para deixá-lo em negrito, itálico ou sublinhado. Veja [Atalhos de formatação](/text-in-menus#formatting-shortcuts).
 
 ## Cor do texto (HEX)
 
@@ -84,21 +84,21 @@ Para exibir o texto em outra fonte, coloque `%!!<nome da fonte>%` antes dele e `
 
 ## Alinhamento do texto
 
-Por padrão, o texto fica alinhado à esquerda. Para centralizar as linhas ou alinhá-las à direita, coloque o código de alinhamento em uma linha separada antes e depois delas:
+Por padrão, o texto fica alinhado à esquerda. Para centralizar linhas ou alinhá-las à direita, coloque o código de alinhamento em uma linha separada, antes e depois delas:
 
 - `^^^` centraliza as linhas.
 - `|||` alinha as linhas à direita.
 
 ```
-Esta linha fica alinhada à esquerda.
+Esta linha está alinhada à esquerda.
 
 ^^^
-Esta linha fica centralizada.
+Esta linha está centralizada.
 Esta também.
 ^^^
 
 |||
-Esta linha fica alinhada à direita.
+Esta linha está alinhada à direita.
 |||
 ```
 
@@ -121,7 +121,7 @@ Comece uma linha com `# ` (maior), `## ` (grande) ou `### ` (pequeno):
 
 ### Listas com marcadores
 
-Comece uma linha com `- `. Adicione dois espaços antes do marcador para cada nível de aninhamento:
+Comece uma linha com `- `. Para cada nível de aninhamento, adicione dois espaços antes do marcador:
 
 ```
 - Primeiro item
@@ -142,7 +142,7 @@ Comece uma linha com um número e um ponto ou parêntese:
 
 ### Marcadores de notas de atualização
 
-As linhas também podem começar com `+`, `-`, `~` ou `*`. Cada um deles recebe seu próprio marcador, o que é perfeito para notas de atualização e registros de alterações:
+As linhas também podem começar com `+`, `-`, `~` ou `*`. Cada um recebe seu próprio marcador, ideal para notas de atualização e registros de alterações:
 
 ```
 + Novo menu principal adicionado
@@ -158,23 +158,23 @@ As linhas também podem começar com `+`, `-`, `~` ou `*`. Cada um deles recebe 
 | `~` | Algo foi alterado |
 | `*` | Algo que merece destaque |
 
-Um item com `-` só recebe o marcador de “removido” quando a lista também tem um item com `+`. Caso contrário, ele é um item normal de uma lista com marcadores. Você pode alterar isso em **Markdown -> Listas -> Marcadores extras (+ - ~ \*) -> Marcador - usado**.
+Um item com `-` só recebe o marcador de "removido" quando a lista também tem um item com `+`. Caso contrário, ele é um item normal de uma lista com marcadores. Você pode mudar isso em **Markdown -> Lists -> Extra Markers (+ - ~ \*) -> - Marker Used**.
 
 > [!NOTE]
-> Novos elementos de Texto e Dica vêm com listas numeradas, marcadores de notas de atualização e [destaques](#callouts) ativados. Eles ficam desativados em elementos de layouts antigos para que o texto não mude de repente. Ative-os no menu **Markdown** do elemento: **Listas -> Listas numeradas**, **Listas -> Marcadores extras (+ - ~ \*)** e **Destaques**.
+> Os novos elementos de Texto e Dica vêm com listas numeradas, marcadores de notas de atualização e [caixas de destaque](#callouts) ativados. Eles ficam desativados nos elementos de layouts antigos, para que o texto não mude de repente. Ative-os no menu **Markdown** do elemento: **Lists -> Numbered Lists**, **Lists -> Extra Markers (+ - ~ \*)** e **Callouts**.
 
 ## Citações
 
-Comece uma linha com `> ` para criar uma citação. Ela continua até a próxima linha vazia:
+Comece uma linha com `> ` para criar uma citação. Ela continua até a próxima linha em branco:
 
 ```
 > Isto é uma citação.
 Esta linha também faz parte dela.
 
-Esta linha já é texto normal novamente.
+Esta linha volta a ser um texto normal.
 ```
 
-As linhas dentro de uma citação também podem começar com `>`, e uma linha contendo apenas `>` adiciona uma linha vazia à citação:
+As linhas dentro de uma citação também podem começar com `>`. Uma linha contendo apenas `>` adiciona uma linha em branco à citação:
 
 ```
 > Primeiro parágrafo da citação.
@@ -182,57 +182,59 @@ As linhas dentro de uma citação também podem começar com `>`, e uma linha co
 > Segundo parágrafo da citação.
 ```
 
-## Destaques
+## Caixas de destaque
 
-Destaques são caixas coloridas com um ícone e um rótulo, ótimas para dicas e avisos. Escreva uma citação cuja primeira linha indique o tipo de destaque:
+As caixas de destaque são caixas coloridas com um ícone e um rótulo, ótimas para dicas e avisos. Escreva uma citação cuja primeira linha indique o tipo da caixa:
 
 ```
 > [!WARNING]
-> Não se esqueça de salvar seu layout!
+> Não se esqueça de salvar o layout!
 ```
 
-<img width="640" alt="Destaques em Markdown" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/markdown_callouts.png?raw=true">
+<img width="640" alt="Caixas de destaque em Markdown" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/markdown_callouts.png?raw=true">
 
 Há cinco tipos: `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]` e `[!CAUTION]`.
 
 ## Hiperlinks
 
-Coloque o texto entre `[ ]` e o link, logo depois, entre `( )`:
+Coloque o texto entre `[ ]` e o link entre `( )`, logo depois:
 
 ```
 [Visite nosso site](https://example.com)
 ```
 
-Os links podem conter parênteses, como `https://en.wikipedia.org/wiki/Minecraft_(video_game)`. Para exibir colchetes no texto do link, coloque um `\` antes deles: `[Clique \[aqui\]](https://example.com)`.
+Os links abrem sites (`https://` ou `http://`) e criam novos e-mails (`mailto:`), assim como a ação [**Open URL in Browser**](/action-scripts#open-url-in-browser).
 
-## Eventos de clique e de foco
+Os links podem conter parênteses, como em `https://en.wikipedia.org/wiki/Minecraft_(video_game)`. Para exibir colchetes no texto do link, coloque um `\` antes deles: `[Clique \[aqui\]](https://example.com)`.
 
-O texto também pode acionar [listeners](/listeners) em vez de abrir um site. Use o prefixo `click:` ou `hover:` com um ID de sua escolha:
+## Eventos de clique e de passar o cursor
+
+O texto também pode acionar [listeners](/listeners) em vez de abrir um site. Use o prefixo `click:` ou `hover:` com um ID à sua escolha:
 
 ```
 [algum texto clicável](click:unique_text_click_event_id)
-[algum texto com evento de foco](hover:unique_text_hover_event_id)
+[algum texto que reage ao cursor](hover:unique_text_hover_event_id)
 ```
 
-Reaja a esses eventos usando os listeners [**Ao clicar no texto Markdown**](/listeners#on-markdown-text-clicked) e [**Ao passar o cursor sobre o texto Markdown**](/listeners#on-markdown-text-hovered). Ambos fornecem o ID como `$$text_event_id`.
+Reaja a eles com os listeners [**On Markdown Text Clicked**](/listeners#on-markdown-text-clicked) e [**On Markdown Text Hovered**](/listeners#on-markdown-text-hovered). Ambos fornecem o ID como `$$text_event_id`.
 
 ## Imagens
 
-Coloque uma imagem em uma linha própria com `![](` + a origem da imagem + `)`:
+Coloque uma imagem em uma linha própria usando `![](` + a origem da imagem + `)`:
 
 ```
 ![](https://example.com/image.png)
 ```
 
-A origem pode ser um URL da web, um arquivo local como `/config/fancymenu/assets/image.png` ou uma imagem de um pacote de recursos. Consulte [Recursos](/resources) para ver todos os tipos de origem.
+A origem pode ser um URL da web, um arquivo local como `/config/fancymenu/assets/image.png` ou uma imagem de um pacote de recursos. Veja [Recursos](/resources) para conhecer todos os tipos de origem.
 
-O texto entre colchetes vira a legenda da imagem:
+O texto entre colchetes se torna a legenda da imagem:
 
 ```
 ![Minha captura de tela legal](/config/fancymenu/assets/screenshot.png)
 ```
 
-As legendas aparecem abaixo da imagem se a opção **Markdown -> Imagens -> Legenda** do elemento estiver ativada.
+As legendas aparecem abaixo da imagem quando a opção **Markdown -> Images -> Caption** do elemento está ativada.
 
 Para tornar uma imagem clicável, coloque-a dentro de um link:
 
@@ -242,7 +244,7 @@ Para tornar uma imagem clicável, coloque-a dentro de um link:
 
 ## Tabelas
 
-Separe as células com `|`. A primeira linha é o cabeçalho, e a segunda linha contém `---` para cada coluna:
+Separe as células com `|`. A primeira linha é o cabeçalho, e a segunda contém `---` para cada coluna:
 
 ```
 | Item | Preço |
@@ -257,7 +259,7 @@ Os dois-pontos na segunda linha alinham a coluna: `:---` à esquerda, `:---:` ao
 
 ## Separadores
 
-Uma linha contendo apenas `---` desenha um separador ao longo do texto.
+Uma linha contendo apenas `---` desenha um separador em toda a extensão do texto.
 
 ## Código
 
@@ -272,9 +274,9 @@ O código exibe o texto como está, sem formatá-lo.
 ```
 ````
 
-Você pode escrever o nome de uma linguagem depois dos primeiros `` ``` ``, como em `` ```json ``. O FancyMenu aceita isso, mas não altera a aparência do código.
+Você pode escrever o nome de uma linguagem depois do primeiro `` ``` ``, como em `` ```json ``. O FancyMenu aceita esse nome, mas ele não muda a aparência do código.
 
-[Placeholders](/placeholders) ainda são substituídos dentro do código.
+Os [marcadores de posição](/placeholders) ainda são substituídos dentro do código.
 
 ## Texto simples
 
@@ -292,30 +294,30 @@ Para fazer isso em linhas inteiras, coloque `;;;` em uma linha própria antes e 
 ;;;
 ```
 
-## Escape de caracteres
+## Escapando caracteres
 
 Para exibir um caractere de formatação como texto normal, coloque um `\` antes dele. Por exemplo, `\*sem itálico\*` exibe `*sem itálico*`.
 
-Isso funciona para `\` `` ` `` `*` `_` `{` `}` `[` `]` `(` `)` `#` `+` `-` `.` `!` `|` `>` `~` e `^`.
+Isso funciona com `\` `` ` `` `*` `_` `{` `}` `[` `]` `(` `)` `#` `+` `-` `.` `!` `|` `>` `~` e `^`.
 
 # Formatação de texto do Minecraft
 
-Os códigos de formatação do Minecraft funcionam na maioria dos campos de texto do FancyMenu. Use `&` no lugar de `§`, usado pelo Minecraft. Por exemplo, `&cAviso` exibe texto vermelho e `&l` deixa o texto em negrito. `&r` redefine a formatação.
+Os códigos de formatação do Minecraft funcionam na maioria dos campos de texto do FancyMenu. Use `&` no lugar do `§` do Minecraft. Por exemplo, `&cAviso` exibe o texto em vermelho, e `&l` deixa o texto em negrito. `&r` redefine a formatação.
 
-Consulte a [Minecraft Wiki](https://minecraft.wiki/w/Formatting_codes) para ver todos os códigos.
+Veja todos os códigos na [Minecraft Wiki](https://minecraft.wiki/w/Formatting_codes).
 
-Os códigos de formatação também funcionam em textos Markdown, exceto dentro de código e texto simples. Para estilos como negrito e itálico, o Markdown costuma ser mais fácil de ler, mas os códigos são práticos para aplicar cores rapidamente.
+Os códigos de formatação também funcionam no texto em Markdown, exceto dentro de blocos de código e de texto simples. Para estilos como negrito e itálico, o Markdown geralmente é mais fácil de ler, mas os códigos são práticos para aplicar cores rapidamente.
 
 # Componentes de texto do Minecraft (sistema de componentes brutos)
 
 Os componentes de texto do Minecraft são textos formatados escritos em JSON. Eles funcionam em textos de **uma única linha**, como **rótulos de botões e controles deslizantes**, mas não em elementos de Texto.
 
-Para usar um componente, defina o rótulo apenas com ele:
+Para usar um deles, defina o componente como o único conteúdo do rótulo:
 
 ```
 {"text":"Texto do rótulo do botão","font":"uniform"}
 ```
 
-Isso exibe `Texto do rótulo do botão` com a fonte `uniform`. Você pode usar [placeholders](/placeholders) no valor de `text`.
+Isso exibe `Texto do rótulo do botão` usando a fonte `uniform`. Você pode usar [marcadores de posição](/placeholders) no valor de `text`.
 
-Para saber mais, consulte as páginas da Minecraft Wiki sobre o [formato dos componentes de texto](https://minecraft.wiki/w/Raw_JSON_text_format) e [fontes](https://minecraft.wiki/w/Resource_pack#Fonts).
+Para saber mais, consulte as páginas da Minecraft Wiki sobre o [formato de componentes de texto](https://minecraft.wiki/w/Raw_JSON_text_format) e [fontes](https://minecraft.wiki/w/Resource_pack#Fonts).

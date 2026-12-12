@@ -2,132 +2,132 @@
 title: Skrypty akcji
 description: >-
   Spraw, by przyciski i menu wykonywały różne czynności za pomocą skryptów
-  akcji. Poznaj wszystkie akcje FancyMenu.
-sourceBlobSha: 07ed5af6f189a91c518131cf3a7ab7a1e0a8305d
+  akcji. Poznaj wszystkie akcje dostępne w FancyMenu.
+sourceBlobSha: 24255726eadbcdd8e9426c58a78c97a6f94626ce
 ---
 
 # Skrypty akcji
 
-Skrypt akcji to lista czynności wykonywanych przez FancyMenu po wystąpieniu określonego zdarzenia, takiego jak kliknięcie przycisku lub otwarcie menu. Każda pozycja na liście to akcja: otwarcie menu, dołączenie do serwera, wyświetlenie wiadomości, odtworzenie dźwięku i wiele innych. Instrukcje takie jak IF i WHILE decydują o tym, które akcje zostaną wykonane i jak często.
+Skrypt akcji to lista czynności, które FancyMenu wykonuje po zajściu określonego zdarzenia, na przykład kliknięciu przycisku lub otwarciu menu. Każda pozycja to akcja: otwarcie menu, dołączenie do serwera, wyświetlenie wiadomości, odtworzenie dźwięku i wiele więcej. Instrukcje takie jak IF i WHILE określają, które akcje zostaną wykonane i jak często.
 
 > [!CAUTION]
-> Skrypty akcji mogą zmieniać pliki, łączyć się z serwerami, otwierać linki i wykonywać polecenia. Korzystaj wyłącznie ze skryptów pochodzących z zaufanych układów.
+> Skrypty akcji mogą zmieniać pliki, łączyć się z serwerami, otwierać linki i wykonywać polecenia. Używaj tylko skryptów z układów, którym ufasz.
 
-<img width="800" alt="Skrypt akcji przycisku tworzony w edytorze układu: Edytuj skrypt akcji, wybór akcji z opcją Pokaż powiadomienie oraz tytuł i wiadomość powiadomienia" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_make.gif?raw=true">
+<img width="800" alt="Skrypt akcji przycisku tworzony w edytorze układu: Edytuj skrypt akcji, lista wyboru akcji z opcją Pokaż powiadomienie oraz pola tytułu i wiadomości powiadomienia" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_make.gif?raw=true">
 
 # Tworzenie skryptu akcji
 
-1. W edytorze układu kliknij prawym przyciskiem myszy przycisk i wybierz **Edytuj skrypt akcji**.
-2. Naciśnij `A`, aby otworzyć wybór akcji.
+1. W edytorze układu kliknij przycisk prawym przyciskiem myszy i wybierz **Edytuj skrypt akcji**.
+2. Naciśnij `A`, aby otworzyć listę wyboru akcji.
 3. Wyszukaj akcję, kliknij ją, a następnie kliknij **Następny krok**.
-4. Skonfiguruj akcję w jej oknie i kliknij **Gotowe**. W przypadku akcji bez ustawień wystarczy kliknąć **Gotowe** w oknie wyboru.
+4. Skonfiguruj akcję w jej oknie i kliknij **Gotowe**. W przypadku akcji bez ustawień wystarczy kliknąć **Gotowe** na liście wyboru.
 5. Kliknij **Gotowe** w edytorze skryptów, a następnie zapisz układ.
 
-Poza edytorem skrypt przycisku jest wykonywany po jego kliknięciu:
+Poza edytorem skrypt przycisku uruchamia się po jego kliknięciu:
 
-<img width="800" alt="Kliknięcie przycisku Co nowego? na ekranie tytułowym wyświetla powiadomienie z tytułem aktualizacji i wiadomością" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_use.gif?raw=true">
+<img width="800" alt="Kliknięcie przycisku Co nowego? na ekranie tytułowym wyświetla powiadomienie z tytułem i wiadomością o aktualizacji" src="https://raw.githubusercontent.com/Keksuccino/docs_fancymenu/refs/heads/wiki-2026/assets/action_script_use.gif?raw=true">
 
 > [!TIP]
-> Kliknij prawym przyciskiem myszy obszar skryptu i otwórz **Dodaj akcję**, aby zobaczyć listę wszystkich akcji. Kliknij prawym przyciskiem myszy akcję na liście, aby dodać ją do ulubionych i wyświetlać na górze.
+> Kliknij prawym przyciskiem myszy obszar skryptu i wybierz **Dodaj akcję**, aby wyświetlić listę wszystkich akcji. Kliknij prawym przyciskiem myszy akcję na tej liście, aby dodać ją do ulubionych i przenieść na jej początek.
 
 # Gdzie można używać skryptów akcji
 
-| Gdzie | Kiedy jest wykonywany | Gdzie go edytować |
+| Miejsce | Kiedy skrypt się uruchamia | Gdzie go edytować |
 |---|---|---|
 | [Przycisk](/elements#button) | Po kliknięciu przycisku. | Kliknij przycisk prawym przyciskiem myszy -> **Edytuj skrypt akcji** |
-| [Suwak](/elements#slider) | Gdy zmieni się wartość suwaka. `$$value` to nowa wartość. | Kliknij suwak prawym przyciskiem myszy -> **Edytuj skrypt akcji** |
-| [Pole wyboru](/elements#checkbox) | Gdy pole wyboru zostanie zaznaczone lub odznaczone. `$$value` to jego nowy stan: `true` lub `false`. | Kliknij pole wyboru prawym przyciskiem myszy -> **Edytuj skrypt akcji** |
-| [Licznik](/elements#ticker) | Zgodnie z ustawieniem **Tryb taktowania**: wielokrotnie, raz na sesję gry lub raz po załadowaniu menu. | Kliknij licznik prawym przyciskiem myszy -> **Edytuj skrypt akcji** |
-| Otwieranie menu | Gdy otwiera się menu układu. | Kliknij tło edytora prawym przyciskiem myszy -> **Edytuj skrypt akcji „Otwórz ekran”** |
-| Zamykanie menu | Gdy zamyka się menu układu. | Kliknij tło edytora prawym przyciskiem myszy -> **Edytuj skrypt akcji „Zamknij ekran”** |
-| [Nasłuchiwacze](/listeners) | Gdy wystąpi ich zdarzenie, na przykład naciśnięcie klawisza lub wiadomość na czacie. | **Pasek menu -> Dostosowywanie -> Zarządzaj nasłuchiwaczami** |
-| [Harmonogramy](/schedulers) | Zgodnie z ich harmonogramem, nawet gdy żadne menu nie jest otwarte. | **Pasek menu -> Dostosowywanie -> Zarządzaj harmonogramami** |
+| [Suwak](/elements#slider) | Po zmianie wartości suwaka. `$$value` oznacza nową wartość. | Kliknij suwak prawym przyciskiem myszy -> **Edytuj skrypt akcji** |
+| [Pole wyboru](/elements#checkbox) | Po zaznaczeniu lub odznaczeniu pola. `$$value` oznacza nowy stan: `true` lub `false`. | Kliknij pole prawym przyciskiem myszy -> **Edytuj skrypt akcji** |
+| [Tykać](/elements#ticker) | Zgodnie z ustawieniem **Tryb tykania**: wielokrotnie, raz na sesję gry albo raz po załadowaniu menu. | Kliknij tykać prawym przyciskiem myszy -> **Edytuj skrypt akcji** |
+| Otwieranie menu | Po otwarciu menu układu. | Kliknij tło edytora prawym przyciskiem myszy -> **Edytuj skrypt akcji „Otwórz ekran”** |
+| Zamykanie menu | Po zamknięciu menu układu. | Kliknij tło edytora prawym przyciskiem myszy -> **Edytuj skrypt akcji „Zamknij ekran”** |
+| [Nasłuchiwacze](/listeners) | Po wystąpieniu zdarzenia, na przykład naciśnięciu klawisza lub otrzymaniu wiadomości na czacie. | **Pasek menu -> Dostosowywanie -> Zarządzaj nasłuchiwaczami** |
+| [Harmonogramy](/schedulers) | Po upływie określonego czasu, nawet gdy żadne menu nie jest otwarte. | **Pasek menu -> Dostosowywanie -> Zarządzaj harmonogramami** |
 
 Skrypty otwierania i zamykania są również dostępne w menu edytora **Układ -> Właściwości układu**.
 
 # Edytor skryptów
 
-- Akcje są wykonywane od góry do dołu. Wpisy wewnątrz instrukcji lub folderu są wcięte.
-- Nowe wpisy są dodawane poniżej zaznaczonego wpisu. Jeśli zaznaczona jest instrukcja lub folder, wpisy są dodawane na jego początku.
-- Kliknij dwukrotnie wartość, aby edytować ją bezpośrednio na liście. Wartości, przy których wyświetla się krótkie podsumowanie, otwierają osobne okno.
-- Przeciągaj wpisy, aby je przenosić. Łańcuchy IF, pętle i foldery można zwinąć za pomocą małego przełącznika przed nimi. Zmienia to tylko widok.
+- Akcje są wykonywane od góry do dołu. Pozycje wewnątrz instrukcji lub folderu są wcięte.
+- Nowe pozycje dodawane są poniżej zaznaczonej pozycji. Jeśli zaznaczona jest instrukcja lub folder, nowe pozycje trafiają na jego początek.
+- Kliknij dwukrotnie wartość, aby edytować ją bezpośrednio na liście. Wartości z krótkim podsumowaniem otwierają osobne okno.
+- Przeciągaj pozycje, aby je przenosić. Łańcuchy IF, pętle i foldery można zwinąć małym przełącznikiem przed nimi. Zmienia to tylko widok.
 - Pasek po prawej stronie to mapa całego skryptu. Kliknij go, aby przejść do wybranej części.
-- Kliknij obszar skryptu prawym przyciskiem myszy, aby uzyskać dostęp do pozostałych opcji, takich jak dodawanie instrukcji czy **Eksportuj skrypt akcji dla AI** (zobacz [Eksport dla AI](/export-for-ai)).
-- Kliknięcie **Anuluj** lub zamknięcie okna odrzuca zmiany. Jeśli wprowadzono zmiany, edytor najpierw zapyta o potwierdzenie.
+- Kliknij prawym przyciskiem myszy obszar skryptu, aby wyświetlić pozostałe opcje, takie jak dodawanie instrukcji i **Eksportuj skrypt akcji dla AI** (zobacz [Eksport dla AI](/export-for-ai)).
+- Wybranie opcji **Anuluj** lub zamknięcie okna odrzuca zmiany. Jeśli wprowadzono jakieś zmiany, edytor najpierw poprosi o potwierdzenie.
 
 ## Skróty klawiszowe
 
-Na macOS klawisz `Ctrl` oznacza `Cmd`.
+Na macOS użyj `Cmd` zamiast `Ctrl`.
 
 | Skrót | Działanie |
 |---|---|
-| `A` | Otwiera wybór akcji. |
-| `Enter` | Edytuje zaznaczony wpis. |
-| `Delete` | Usuwa zaznaczony wpis. |
-| `Up` / `Down` | Zaznacza wpis powyżej lub poniżej. |
-| `Shift + Up` / `Shift + Down` | Przesuwa zaznaczony wpis w górę lub w dół. |
+| `A` | Otwiera listę wyboru akcji. |
+| `Enter` | Edytuje zaznaczoną pozycję. |
+| `Delete` | Usuwa zaznaczoną pozycję. |
+| `Up` / `Down` | Zaznacza pozycję powyżej lub poniżej. |
+| `Shift + Up` / `Shift + Down` | Przenosi zaznaczoną pozycję w górę lub w dół. |
 | `Ctrl + C` / `Ctrl + V` | Kopiuje i wkleja akcję. Nie można kopiować instrukcji ani bloków. |
-| `Ctrl + Z` | Cofa. |
-| `Ctrl + Y` lub `Ctrl + Shift + Z` | Ponawia. |
-| `Ctrl + S` | Zapisuje skrypt i zamyka edytor, tak jak **Gotowe**. |
+| `Ctrl + Z` | Cofa ostatnią czynność. |
+| `Ctrl + Y` lub `Ctrl + Shift + Z` | Ponawia cofniętą czynność. |
+| `Ctrl + S` | Zapisuje skrypt i zamyka edytor, tak jak przycisk **Gotowe**. |
 
 # Instrukcje
 
-Instrukcje decydują o tym, które akcje zostaną wykonane i jak często. Dodaj je, klikając obszar skryptu prawym przyciskiem myszy.
+Instrukcje określają, które akcje zostaną wykonane i jak często. Dodaj je, klikając prawym przyciskiem myszy obszar skryptu.
 
 ## If, Else-If i Else
 
-Opcja **Dodaj instrukcję IF** pyta o [warunki](/conditions). Akcje wewnątrz IF są wykonywane tylko wtedy, gdy warunki są spełnione.
+Opcja **Dodaj instrukcję IF** prosi o podanie [warunków](/conditions). Akcje wewnątrz IF są wykonywane tylko wtedy, gdy warunki są spełnione.
 
-Kliknij IF prawym przyciskiem myszy, aby dodać kolejne instrukcje do łańcucha:
+Kliknij IF prawym przyciskiem myszy, aby dodać kolejne elementy do łańcucha:
 
-- **Dodaj instrukcję ELSE-IF**: sprawdza własne warunki, jeśli powyższa instrukcja IF nie została wykonana.
-- **Dodaj instrukcję ELSE**: jest wykonywana, jeśli nie została wykonana żadna wcześniejsza instrukcja z łańcucha.
+- **Dodaj instrukcję ELSE-IF**: sprawdza własne warunki, jeśli poprzedzająca je instrukcja IF nie została wykonana.
+- **Dodaj instrukcję ELSE**: uruchamia się, jeśli nie uruchomił się żaden wcześniejszy element łańcucha.
 
-Na przykład IF z warunkiem **Układ jest włączony** może wyświetlać powiadomienie tylko wtedy, gdy włączony jest zimowy układ, a ELSE może w przeciwnym razie odtworzyć dźwięk.
+Na przykład instrukcja IF z warunkiem **Układ jest włączony** może wyświetlać powiadomienie tylko wtedy, gdy włączony jest zimowy układ, a instrukcja ELSE może w przeciwnym razie odtworzyć dźwięk.
 
 ## Pętla While
 
-Opcja **Dodaj pętlę WHILE** powtarza zawarte w niej akcje tak długo, jak spełnione są jej [warunki](/conditions).
+Opcja **Dodaj pętlę WHILE** powtarza znajdujące się w niej akcje tak długo, jak spełnione są jej [warunki](/conditions).
 
-Każde uruchomienie kończy się po 3 sekundach, więc nieskończona pętla nie może zawiesić gry. To nie jest timer: jeśli coś ma się wydarzyć później lub wielokrotnie, użyj [Wykonaj później](#execute-later), [licznika](/elements#ticker) lub [harmonogramu](/schedulers).
+Każde uruchomienie pętli kończy się po 3 sekundach, dzięki czemu nieskończona pętla nie może zawiesić gry. Nie jest to zegar: jeśli coś ma się wydarzyć później lub powtarzać, użyj bloku [Wykonaj później](#execute-later), elementu [Tykać](/elements#ticker) albo [harmonogramu](/schedulers).
 
 ## Pętla For Each
 
-Opcja **Dodaj pętlę FOR EACH** wykonuje zawarte w niej akcje raz dla każdego wpisu na [liście zmiennej](/variables#text-and-list-variables), od pierwszego do ostatniego wpisu.
+Opcja **Dodaj pętlę FOR EACH** wykonuje znajdujące się w niej akcje raz dla każdego elementu [zmiennej listowej](/variables#text-and-list-variables), od pierwszego do ostatniego.
 
-- `$$list_entry` oznacza bieżący wpis, a `$$list_index` — jego indeks. Pierwszy wpis ma indeks 0.
+- `$$list_entry` oznacza bieżący element, a `$$list_index` — jego indeks. Indeks pierwszego elementu to 0.
 - Obie zmienne działają w wartościach akcji i warunkach wewnątrz pętli.
-- Wpisz nazwę listy bez `$$`, na przykład `quest_log`. W nazwie mogą być używane placeholdery.
-- Pętla odczytuje listę tylko raz, na początku, dlatego akcje wewnątrz niej mogą bezpiecznie zmieniać listę.
-- Podobnie jak pętle WHILE, każde uruchomienie kończy się po 3 sekundach.
+- Wpisz nazwę listy bez `$$`, na przykład `quest_log`. W nazwie można używać symboli zastępczych.
+- Pętla odczytuje listę tylko raz, przy uruchomieniu, więc akcje znajdujące się w niej mogą bezpiecznie modyfikować listę.
+- Podobnie jak w przypadku pętli WHILE, każde uruchomienie kończy się po 3 sekundach.
 
 Przykłady znajdziesz w sekcji [Przechodzenie przez listę](/variables#going-through-a-list).
 
 # Bloki
 
-Bloki zmieniają sposób wykonywania akcji lub pomagają uporządkować skrypt. Dodaj je, klikając obszar skryptu prawym przyciskiem myszy.
+Bloki zmieniają moment uruchamiania akcji lub pomagają uporządkować skrypt. Dodaj je, klikając prawym przyciskiem myszy obszar skryptu.
 
-## Blok opóźnienia
+## Blok opóźniający
 
-Opcja **Dodaj blok DELAY GATE** wstrzymuje zawarte w nim akcje na określony czas w milisekundach (`1000` to jedna sekunda).
+Opcja **Dodaj blok DELAY GATE** wstrzymuje jego akcje na określony czas w milisekundach (`1000` to jedna sekunda).
 
-- Gdy skrypt po raz pierwszy dotrze do bloku, uruchamia on timer, ale pomija swoje akcje. Pozostała część skryptu jest od razu wykonywana dalej.
+- Przy pierwszym dotarciu skryptu do bloku uruchamia się odliczanie, a jego akcje są pomijane. Pozostała część skryptu jest od razu wykonywana dalej.
 - Jeśli skrypt ponownie dotrze do bloku przed upływem czasu, akcje znów zostaną pominięte.
-- Od tej chwili akcje bloku są wykonywane za każdym razem, gdy skrypt do niego dotrze.
-- W skryptach elementów timer uruchamia się ponownie po ponownym otwarciu menu lub zmianie jego rozmiaru.
+- Od tej chwili akcje są wykonywane za każdym razem, gdy skrypt dotrze do bloku.
+- W skryptach elementów odliczanie rozpoczyna się od nowa po ponownym otwarciu lub zmianie rozmiaru menu.
 
-Blok przydaje się w przypadku [liczników](/elements#ticker), na przykład do wyświetlenia czegoś dopiero po kilku sekundach od otwarcia menu. Sam z siebie niczego nie uruchamia — do tego służy opcja Wykonaj później.
+Blok ten sprawdza się w przypadku [elementów Tykać](/elements#ticker), na przykład gdy coś ma się wyświetlić dopiero po kilku sekundach od otwarcia menu. Sam z siebie niczego nie uruchamia — do tego służy opcja Wykonaj później.
 
 ## Wykonaj później
 
-Opcja **Dodaj blok EXECUTE LATER** wykonuje zawarte w nim akcje jeden raz po upływie określonego czasu w milisekundach. Pozostała część skryptu jest od razu wykonywana dalej.
+Opcja **Dodaj blok EXECUTE LATER** uruchamia znajdujące się w nim akcje jeden raz po określonym czasie w milisekundach. Pozostała część skryptu jest od razu wykonywana dalej.
 
-Za każdym razem, gdy skrypt dotrze do bloku, rozpoczyna się nowe odliczanie. To dobre rozwiązanie w przypadku skryptów uruchamianych tylko raz, takich jak skrypt kliknięcia przycisku lub otwarcia menu.
+Za każdym razem, gdy skrypt dotrze do bloku, rozpoczyna się nowe odliczanie. Sprawdza się to w skryptach uruchamianych tylko raz, na przykład po kliknięciu przycisku lub otwarciu menu.
 
 ## Folder
 
-Opcja **Dodaj folder** grupuje akcje pod określoną nazwą. Folder wykonuje wszystkie zawarte w nim akcje i służy jedynie do porządkowania długich skryptów. Kliknij dwukrotnie jego nazwę, aby ją zmienić.
+Opcja **Dodaj folder** grupuje akcje pod wybraną nazwą. Wykonuje wszystkie zawarte w nim akcje i służy tylko do porządkowania długich skryptów. Kliknij dwukrotnie nazwę folderu, aby ją zmienić.
 
 ## Komentarz
 
@@ -135,17 +135,17 @@ Opcja **Dodaj komentarz** dodaje notatkę dla siebie. Nie wykonuje żadnej czynn
 
 # Jak działają skrypty
 
-- Akcje są wykonywane od góry do dołu. Jeśli akcja się nie powiedzie, do dziennika gry zostanie zapisany błąd, ale pozostała część skryptu będzie nadal wykonywana.
-- Wartości placeholderów są pobierane w chwili wykonywania akcji, dlatego akcja widzi zmiany wprowadzone przez wcześniejsze akcje.
-- Pobieranie plików, rozpakowywanie plików ZIP i żądania internetowe są realizowane w tle. Następna akcja na nie nie czeka. Aby wykonać akcje po ich zakończeniu, użyj nasłuchiwaczy [**Po pobraniu pliku za pomocą akcji**](/listeners#on-file-downloaded-via-action) i [**Po rozpakowaniu ZIP za pomocą akcji**](/listeners#on-zip-extracted-via-action) albo zmiennej odpowiedzi akcji [**Wyślij żądanie HTTP**](#send-http-request).
+- Akcje są wykonywane od góry do dołu. Jeśli akcja się nie powiedzie, w dzienniku gry zostanie zapisany błąd, ale reszta skryptu będzie nadal wykonywana.
+- Symbole zastępcze w wartościach są zastępowane bieżącymi wartościami w chwili uruchomienia akcji. Dzięki temu akcja widzi zmiany wprowadzone przez wcześniejsze akcje.
+- Pobieranie plików, rozpakowywanie archiwów ZIP i żądania internetowe są wykonywane w tle. Kolejna akcja na nie nie czeka. Aby uruchomić akcje po ich zakończeniu, użyj nasłuchiwaczy [**Po pobraniu pliku przez akcję**](/listeners#on-file-downloaded-via-action) i [**Po rozpakowaniu ZIP przez akcję**](/listeners#on-zip-extracted-via-action) albo zmiennej odpowiedzi akcji [**Wyślij żądanie HTTP**](#send-http-request).
 
 # Wartości akcji
 
 Większość akcji wymaga wartości, na przykład adresu serwera. Proste wartości to wpisywany tekst. Akcje z większą liczbą ustawień mają własne okno.
 
-## Placeholdery
+## Symbole zastępcze
 
-Wartości mogą zawierać [placeholdery](/placeholders), na przykład nazwę gracza. Są one zastępowane w chwili wykonywania akcji:
+Wartości mogą zawierać [symbole zastępcze](/placeholders), na przykład nazwę gracza. Są one zastępowane, gdy uruchamia się akcja:
 
 ```
 /say Witaj ponownie, {"placeholder":"playername"}!
@@ -157,7 +157,7 @@ Wpisz `$$` i nazwę zmiennej, aby użyć jej wartości w akcji lub warunku. Wiel
 
 ### Własne zmienne
 
-Każda zmienna utworzona w **Pasek menu -> Dostosowywanie -> Zarządzaj zmiennymi** działa z `$$` i swoją nazwą. Zmienna o nazwie `coins` to `$$coins` w każdym skrypcie. Na przykład akcja **Wyświetl na czacie [po stronie klienta]** z taką wartością informuje gracza, ile ma monet:
+Każda zmienna utworzona w **pasek menu -> Dostosowywanie -> Zarządzaj zmiennymi** działa z `$$` i swoją nazwą. Zmienna o nazwie `coins` to `$$coins` w każdym skrypcie. Na przykład akcja **Wyświetl na czacie [po stronie klienta]** z poniższą wartością poinformuje gracza, ile ma monet:
 
 ```
 &6Masz $$coins monet!
@@ -172,31 +172,31 @@ Niektóre funkcje udostępniają skryptowi własne zmienne:
 - [Suwak](/elements#slider) udostępnia `$$value`, czyli nową wartość.
 - [Pole wyboru](/elements#checkbox) udostępnia `$$value`, czyli nowy stan: `true` lub `false`.
 - [Pętla For Each](#for-each-loop) udostępnia `$$list_entry` i `$$list_index`.
-- Każdy [nasłuchiwacz](/listeners#listener-variables) wymienia udostępniane przez siebie zmienne, na przykład naciśnięty klawisz.
+- Każdy [nasłuchiwacz](/listeners#listener-variables) wymienia udostępniane przez siebie zmienne, na przykład klawisz, który został naciśnięty.
 
-Zmienne te istnieją tylko podczas wykonywania skryptu. Jeśli zmienna skryptu ma taką samą nazwę jak jedna z własnych zmiennych, `$$name` oznacza zmienną skryptu.
+Zmienne te istnieją tylko podczas działania skryptu. Jeśli jedna z nich ma taką samą nazwę jak Twoja zmienna, `$$name` oznacza zmienną skryptu.
 
 # Wszystkie akcje
 
-Wszystkie akcje dostępne w FancyMenu, pogrupowane według przeznaczenia.
+Wszystkie akcje dostępne w FancyMenu, pogrupowane według ich działania.
 
 ## Ekrany i menu
 
-### Otwórz ekran lub niestandardowy interfejs
+### Otwórz ekran lub niestandardowe GUI
 
 **Identyfikator:** `opengui`
 
-Otwiera menu gry, moda lub [niestandardowy interfejs](/custom-guis).
+Otwiera menu gry, moda lub [niestandardowe GUI](/custom-guis).
 
 **Wartość:** [identyfikator ekranu](/screen-identifiers), na przykład `options_screen`
 
-Wielkość liter ma znaczenie. Niektórych menu modów nie można w ten sposób otworzyć. W takim przypadku użyj akcji [**Naśladuj przycisk gry/moda**](#mimic-vanillamod-button) dla przycisku, który otwiera to menu.
+Wielkość liter ma znaczenie. Niektórych menu modów nie można otworzyć w ten sposób. W takim przypadku użyj opcji [**Naśladuj przycisk gry/moda**](#mimic-vanillamod-button) na przycisku, który otwiera dane menu.
 
 ### Zamknij ekran
 
 **Identyfikator:** `closegui`
 
-Zamyka otwarte menu. Poza światem gry otwiera ekran tytułowy.
+Zamyka otwarte menu. Jeśli gracz nie znajduje się w świecie, otwiera się ekran tytułowy.
 
 **Wartość:** brak
 
@@ -204,7 +204,7 @@ Zamyka otwarte menu. Poza światem gry otwiera ekran tytułowy.
 
 **Identyfikator:** `update_screen`
 
-Przebudowuje otwarte menu, tak jak przy zmianie rozmiaru okna. Przydatne po zmianie skali interfejsu lub innych opcji.
+Odbudowuje otwarte menu, tak jak dzieje się to po zmianie rozmiaru okna. Przydatne po zmianie skali GUI lub innych opcji.
 
 **Wartość:** brak
 
@@ -212,7 +212,7 @@ Przebudowuje otwarte menu, tak jak przy zmianie rozmiaru okna. Przydatne po zmia
 
 **Identyfikator:** `back_to_last_screen`
 
-Wraca do wcześniej otwartego menu. W przypadku [niestandardowego interfejsu](/custom-guis) jest to menu, z którego został on otwarty.
+Wraca do wcześniej otwartego menu. W przypadku [niestandardowego GUI](/custom-guis) jest to menu, z którego je otwarto.
 
 **Wartość:** brak
 
@@ -223,19 +223,19 @@ Wraca do wcześniej otwartego menu. W przypadku [niestandardowego interfejsu](/c
 Wyświetla powiadomienie w prawym górnym rogu. Skonfiguruj je w osobnym oknie:
 
 - **Szerokość powiadomienia**: od 120 do 320 pikseli.
-- **Czas wyświetlania (ms)**: jak długo powiadomienie jest widoczne — od 1 sekundy (`1000`) do 10 minut.
-- **Tytuł** i **Wiadomość**: tekst z [kodami formatowania](/text-formatting#minecraft-text-formatting) lub w formacie JSON komponentu tekstowego Minecrafta.
-- **Źródło tekstury ikony** i **Źródło tekstury tła**: opcjonalne [obrazy](/resources). Ikony najlepiej wyglądają w rozmiarze 20 × 20 pikseli, a tła powinny mieć 32 piksele wysokości i szerokość równą szerokości powiadomienia.
+- **Czas wyświetlania (ms)**: jak długo ma być widoczne — od 1 sekundy (`1000`) do 10 minut.
+- **Tytuł** i **Wiadomość**: tekst z [kodami formatowania](/text-formatting#minecraft-text-formatting) albo w formacie JSON komponentu tekstowego Minecrafta.
+- **Źródło tekstury ikony** i **Źródło tekstury tła**: opcjonalne [obrazy](/resources). Ikony najlepiej wyglądają w rozmiarze 20x20 pikseli, a tła powinny mieć 32 piksele wysokości i szerokość dopasowaną do powiadomienia.
 
 ### Naśladuj przycisk gry/moda
 
 **Identyfikator:** `mimicbutton`
 
-Kliknie przycisk gry lub moda tak, jak zrobiłby to gracz.
+Klika przycisk gry lub moda tak, jakby zrobił to gracz.
 
-**Wartość:** [lokalizator widżetu](/widget-locators) przycisku, na przykład `title_screen:mc_titlescreen_options_button`
+**Wartość:** [lokator widżetu](/widget-locators) przycisku, na przykład `title_screen:mc_titlescreen_options_button`
 
-Aby go uzyskać, kliknij przycisk w edytorze prawym przyciskiem myszy i wybierz **Kopiuj lokalizator widżetu**.
+Aby go uzyskać, kliknij przycisk w edytorze prawym przyciskiem myszy i wybierz **Kopiuj lokator widżetu**.
 
 ## Układy i elementy
 
@@ -263,13 +263,13 @@ Wyłącza układ.
 
 **Wartość:** nazwa układu bez `.txt`
 
-Wszystkie trzy akcje układu zapisują zmianę i natychmiast aktualizują otwarte menu. Wielkość liter w nazwie ma znaczenie.
+Wszystkie trzy akcje układu zapisują zmianę i natychmiast odświeżają otwarte menu. Wielkość liter w nazwie ma znaczenie.
 
 ### Przełącz animator elementu
 
 **Identyfikator:** `toggle_element_animator`
 
-Włącza [animator elementu](/element-animator), jeśli jest wyłączony, lub go wyłącza, jeśli jest włączony. Animacja rozpoczyna się od początku. Zmiana stanu zostaje zapisana.
+Włącza wyłączony [animator elementu](/element-animator) lub wyłącza włączony. Animacja rozpoczyna się od początku. Stan zostaje zapisany.
 
 **Wartość:** identyfikator animatora elementu
 
@@ -277,7 +277,7 @@ Włącza [animator elementu](/element-animator), jeśli jest wyłączony, lub go
 
 **Identyfikator:** `enable_element_animator`
 
-Włącza [animator elementu](/element-animator). Jeśli był wyłączony, jego animacja rozpoczyna się od początku.
+Włącza [animator elementu](/element-animator). Jeśli był wyłączony, animacja rozpoczyna się od początku.
 
 **Wartość:** identyfikator animatora elementu
 
@@ -289,11 +289,11 @@ Wyłącza [animator elementu](/element-animator) i resetuje jego animację.
 
 **Wartość:** identyfikator animatora elementu
 
-### Zresetuj animator elementu
+### Resetuj animator elementu
 
 **Identyfikator:** `reset_element_animator`
 
-Rozpoczyna animację [animatora elementu](/element-animator) od początku, nie włączając go ani nie wyłączając.
+Rozpoczyna animację [animatora elementu](/element-animator) od początku, nie włączając ani nie wyłączając go.
 
 **Wartość:** identyfikator animatora elementu
 
@@ -305,24 +305,24 @@ Ustawia tekst w [polu tekstowym](/elements#text-input-field) FancyMenu lub gry.
 
 **Wartość:** `element_identifier|||text|||force`
 
-Jeśli `force` ma wartość `true`, tekst zostanie zmieniony również wtedy, gdy pole jest wyłączone (nieaktywne).
+Jeśli `force` ma wartość `true`, tekst zmieni się również wtedy, gdy pole jest wyłączone (nieaktywne).
 
 ### Przewiń element
 
 **Identyfikator:** `scroll_scroll_area`
 
-Przewija [obszar przewijania](/scrollable-areas) lub element [Tekst](/elements#text). Skonfiguruj akcję w osobnym oknie:
+Przewija [obszar przewijania](/scrollable-areas) lub element [Tekst](/elements#text). Ustawienia znajdują się w osobnym oknie:
 
-- **Identyfikator przewijanego elementu**: obszar lub element Tekst do przewinięcia.
+- **Identyfikator przewijanego elementu**: obszar lub tekst do przewinięcia.
 - **Przewiń do**:
-  - **Początku** lub **Końca**.
-  - **Pozycji**: **Pozycja pozioma** i **Pozycja pionowa** w pikselach. Zostaw jedno pole puste, aby zachować jego bieżącą wartość.
-  - **Elementu** (tylko obszary): przewija do chwili, gdy element o **Identyfikatorze elementu docelowego** znajdzie się na początku.
-  - **Numeru wiersza** (tylko elementy Tekst): pierwszy wiersz ma numer `1`.
-  - **Wiersza z tekstem** (tylko elementy Tekst): pierwszego wiersza zawierającego **Tekst w wierszu**. Wielkość liter nie ma znaczenia.
-- **Płynnie przewiń**: przewija płynnie zamiast przeskakiwać. Wymaga włączonego płynnego przewijania dla danego elementu.
+  - **Początek** lub **Koniec**.
+  - **Pozycja**: **Pozycja pozioma** i **Pozycja pionowa** w pikselach. Jedną wartość można pozostawić pustą, aby jej nie zmieniać.
+  - **Element** (tylko obszary): przewija do momentu, gdy element o **Identyfikatorze elementu, do którego przewinąć**, znajdzie się na początku.
+  - **Numer wiersza** (tylko tekst): pierwszy wiersz ma numer `1`.
+  - **Wiersz z tekstem** (tylko tekst): pierwszy wiersz zawierający **Tekst w wierszu**. Wielkość liter nie ma znaczenia.
+- **Płynne przewijanie**: przewija płynnie zamiast przeskakiwać. Wymaga włączenia płynnego przewijania dla elementu.
 
-Nie robi nic, jeśli wskazany element nie istnieje.
+Nie robi nic, jeśli taki element nie istnieje.
 
 ## Dźwięk i wideo
 
@@ -330,7 +330,7 @@ Nie robi nic, jeśli wskazany element nie istnieje.
 
 **Identyfikator:** `audio_next_track`
 
-Przechodzi do następnego utworu w elemencie [Audio](/elements#audio).
+Przechodzi do następnego utworu w [elemencie Audio](/elements#audio).
 
 **Wartość:** identyfikator elementu Audio, na przykład `menu_music`
 
@@ -338,7 +338,7 @@ Przechodzi do następnego utworu w elemencie [Audio](/elements#audio).
 
 **Identyfikator:** `audio_previous_track`
 
-Wraca do poprzedniego utworu w elemencie [Audio](/elements#audio).
+Wraca do poprzedniego utworu w [elemencie Audio](/elements#audio).
 
 **Wartość:** identyfikator elementu Audio
 
@@ -346,15 +346,15 @@ Wraca do poprzedniego utworu w elemencie [Audio](/elements#audio).
 
 **Identyfikator:** `set_audio_element_volume`
 
-Ustawia głośność elementu [Audio](/elements#audio) w zakresie od `0.0` (0%) do `1.0` (100%).
+Ustawia głośność [elementu Audio](/elements#audio) od `0.0` (0%) do `1.0` (100%).
 
 **Wartość:** `element_identifier:volume`, na przykład `menu_music:0.5`
 
-### Wstrzymaj/wznów utwór
+### Przełącz odtwarzanie/wstrzymanie utworu
 
 **Identyfikator:** `audio_toggle_play`
 
-Wstrzymuje odtwarzany element [Audio](/elements#audio) lub wznawia jego odtwarzanie.
+Wstrzymuje odtwarzany [element Audio](/elements#audio) lub odtwarza wstrzymany.
 
 **Wartość:** identyfikator elementu Audio
 
@@ -362,10 +362,10 @@ Wstrzymuje odtwarzany element [Audio](/elements#audio) lub wznawia jego odtwarza
 
 **Identyfikator:** `play_audio`
 
-Odtwarza plik audio jeden raz. Skonfiguruj akcję w osobnym oknie, określając **Źródło dźwięku**, **Kanał dźwięku** i **Głośność bazową** (maksymalnie 100%).
+Odtwarza plik dźwiękowy jeden raz. Ustawienia znajdują się w osobnym oknie: **Źródło dźwięku**, **Kanał dźwięku** i **Głośność podstawowa** (do 100%).
 
 - FancyMenu czeka do dziesięciu sekund na załadowanie dźwięku.
-- Nie działa w [liczniku](/elements#ticker) działającym w tle (asynchronicznie). Zamiast tego FancyMenu wyświetli błąd.
+- Nie działa w elemencie [Tykać](/elements#ticker) uruchamianym w tle (asynchronicznie). Zamiast tego FancyMenu wyświetli błąd.
 
 Akcja [**Zatrzymaj wszystkie dźwięki akcji**](#stop-all-action-audios) zatrzymuje dźwięki uruchomione tą akcją.
 
@@ -373,7 +373,7 @@ Akcja [**Zatrzymaj wszystkie dźwięki akcji**](#stop-all-action-audios) zatrzym
 
 **Identyfikator:** `stop_all_action_audios`
 
-Zatrzymuje wszystkie dźwięki uruchomione akcją [**Odtwórz dźwięk**](#play-audio). Odtwarzanie elementów Audio, dźwięki menu i dźwięki przycisków są kontynuowane.
+Zatrzymuje wszystkie dźwięki uruchomione akcją [**Odtwórz dźwięk**](#play-audio). Elementy Audio, dźwięki menu i dźwięki przycisków są odtwarzane dalej.
 
 **Wartość:** brak
 
@@ -381,7 +381,7 @@ Zatrzymuje wszystkie dźwięki uruchomione akcją [**Odtwórz dźwięk**](#play-
 
 **Identyfikator:** `set_video_element_volume`
 
-Ustawia głośność elementu [Wideo](/video) w zakresie od `0.0` (0%) do `1.0` (100%).
+Ustawia głośność [elementu wideo](/video) od `0.0` (0%) do `1.0` (100%).
 
 **Wartość:** `video_element_identifier:volume`
 
@@ -389,23 +389,23 @@ Ustawia głośność elementu [Wideo](/video) w zakresie od `0.0` (0%) do `1.0` 
 
 **Identyfikator:** `set_video_element_play_time`
 
-Przechodzi do określonego czasu w elemencie [Wideo](/video), wyrażonego w milisekundach.
+Przechodzi do wybranego miejsca w [elemencie wideo](/video), podanego w milisekundach.
 
 **Wartość:** `video_element_identifier:time_in_ms`, na przykład `intro_video:30000`
 
-### Wstrzymaj/wznów element wideo
+### Przełącz wstrzymanie elementu wideo
 
 **Identyfikator:** `toggle_video_element_pause_state`
 
-Wstrzymuje odtwarzany element [Wideo](/video) lub wznawia jego odtwarzanie.
+Wstrzymuje odtwarzany [element wideo](/video) lub odtwarza wstrzymany.
 
-**Wartość:** identyfikator elementu Wideo
+**Wartość:** identyfikator elementu wideo
 
 ### Ustaw głośność tła wideo
 
 **Identyfikator:** `set_video_menu_background_volume`
 
-Ustawia głośność [tła menu wideo](/video) w zakresie od `0.0` (0%) do `1.0` (100%).
+Ustawia głośność [tła menu wideo](/video) od `0.0` (0%) do `1.0` (100%).
 
 **Wartość:** `background_identifier:volume`
 
@@ -416,15 +416,15 @@ Ustawia głośność [tła menu wideo](/video) w zakresie od `0.0` (0%) do `1.0`
 
 **Identyfikator:** `set_video_menu_background_play_time`
 
-Przechodzi do określonego czasu [tła menu wideo](/video), wyrażonego w milisekundach.
+Przechodzi do wybranego miejsca w [tle menu wideo](/video), podanego w milisekundach.
 
 **Wartość:** `background_identifier:time_in_ms`
 
-### Wstrzymaj/wznów tło wideo
+### Przełącz wstrzymanie tła wideo
 
 **Identyfikator:** `toggle_video_menu_background_pause_state`
 
-Wstrzymuje odtwarzane [tło menu wideo](/video) lub wznawia jego odtwarzanie.
+Wstrzymuje odtwarzane [tło menu wideo](/video) lub odtwarza wstrzymane.
 
 **Wartość:** identyfikator tła menu
 
@@ -438,7 +438,7 @@ Wstrzymuje odtwarzane [tło menu wideo](/video) lub wznawia jego odtwarzanie.
 
 **Wartość:** `adres` lub `adres:port`, na przykład `play.example.net`
 
-Jeśli nie podano portu, używany jest `25565`. Gdy świat lub serwer jest już wczytany, zamiast tego wyświetlany jest błąd. Serwery, których nie ma na liście serwerów, zostają do niej dodane.
+Jeśli nie podano portu, używany jest `25565`. Gdy świat lub serwer jest już załadowany, zamiast tego wyświetla się błąd. Serwery spoza listy serwerów zostają do niej dodane.
 
 ### Wejdź do świata
 
@@ -446,11 +446,11 @@ Jeśli nie podano portu, używany jest `25565`. Gdy świat lub serwer jest już 
 
 Wczytuje świat dla jednego gracza.
 
-**Wartość:** nazwa folderu świata w katalogu `saves`, na przykład `Survival Island`
+**Wartość:** nazwa folderu świata w `saves`, na przykład `Survival Island`
 
-Nie robi nic, jeśli taki świat nie istnieje. Gdy świat lub serwer jest już wczytany, zamiast tego wyświetlany jest błąd.
+Nie robi nic, jeśli taki świat nie istnieje. Gdy świat lub serwer jest już załadowany, zamiast tego wyświetla się błąd.
 
-### Wejdź do ostatniego świata/dołącz do ostatniego serwera
+### Wejdź do ostatniego świata / dołącz do ostatniego serwera
 
 **Identyfikator:** `join_last_world`
 
@@ -458,7 +458,7 @@ Wczytuje świat lub łączy z serwerem, na którym gracz grał ostatnio.
 
 **Wartość:** brak
 
-Gdy świat lub serwer jest już wczytany, zamiast tego wyświetlany jest błąd. Serwer, którego nie ma na liście serwerów, zostaje do niej dodany.
+Gdy świat lub serwer jest już załadowany, zamiast tego wyświetla się błąd. Serwer spoza listy serwerów zostaje do niej dodany.
 
 ### Opuść świat lub serwer
 
@@ -468,19 +468,19 @@ Opuszcza świat lub serwer i otwiera menu.
 
 **Wartość:** [identyfikator ekranu](/screen-identifiers) menu do otwarcia, na przykład `title_screen`
 
-Działa tylko wtedy, gdy świat jest wczytany. Obsługiwane są również [niestandardowe interfejsy](/custom-guis). Jeśli nie można otworzyć menu, otwierany jest ekran tytułowy.
+Działa tylko wtedy, gdy świat jest załadowany. Obsługiwane są również [niestandardowe GUI](/custom-guis). Jeśli menu nie można otworzyć, otworzy się ekran tytułowy.
 
 ## Czat i polecenia
 
-### Wyślij wiadomość na czacie/wykonaj polecenie
+### Wyślij wiadomość na czacie / polecenie
 
 **Identyfikator:** `sendmessage`
 
-Wysyła wiadomość na czacie lub wykonuje polecenie tak, jakby wpisał je gracz.
+Wysyła wiadomość na czacie lub wykonuje polecenie, tak jakby wpisał je gracz.
 
-**Wartość:** wiadomość lub polecenie rozpoczynające się od `/`, na przykład `/spawn`
+**Wartość:** wiadomość albo polecenie poprzedzone ukośnikiem `/`, na przykład `/spawn`
 
-### Wykonaj polecenie na zintegrowanym serwerze
+### Wykonaj polecenie jako serwer zintegrowany
 
 **Identyfikator:** `execute_command_as_integrated_server`
 
@@ -489,25 +489,25 @@ Wykonuje polecenie w trybie dla jednego gracza jako serwer, niezależnie od upra
 **Wartość:** polecenie, na przykład `/give @p minecraft:diamond 1`
 
 > [!WARNING]
-> Działa tylko w trybie dla jednego gracza, gdy świat nie jest otwarty dla sieci LAN. W pozostałych przypadkach nie robi nic.
+> Działa tylko w trybie dla jednego gracza, gdy świat nie jest otwarty dla sieci LAN. W pozostałych przypadkach nic nie robi.
 
 ### Wklej do czatu
 
 **Identyfikator:** `paste_to_chat`
 
-Wstawia tekst do pola wpisywania wiadomości na czacie, gdy świat jest wczytany. Jeśli czat nie jest otwarty, otwiera się z tym tekstem.
+Wstawia tekst do pola wpisywania na czacie, gdy świat jest załadowany. Jeśli czat nie jest otwarty, otworzy się z wstawionym tekstem.
 
-**Wartość:** `true:text` dodaje tekst do tego, co już wpisano, a `false:text` zastępuje dotychczasowy tekst
+**Wartość:** `true:text` dodaje tekst do już wpisanego, a `false:text` zastępuje go
 
 ### Wyświetl na czacie [po stronie klienta]
 
 **Identyfikator:** `display_in_chat_client_side`
 
-Wyświetla wiadomość na czacie widoczną tylko dla tego gracza. Nic nie jest wysyłane na serwer.
+Wyświetla wiadomość na czacie, którą widzi tylko dany gracz. Nic nie jest wysyłane na serwer.
 
-**Wartość:** tekst z [kodami formatowania](/text-formatting#minecraft-text-formatting) lub w formacie JSON komponentu tekstowego Minecrafta, na przykład `&aWitaj ponownie!`
+**Wartość:** tekst z [kodami formatowania](/text-formatting#minecraft-text-formatting) albo w formacie JSON komponentu tekstowego Minecrafta, na przykład `&aWitaj ponownie!`
 
-Nie robi nic, jeśli żaden świat nie jest wczytany.
+Nie robi nic, jeśli żaden świat nie jest załadowany.
 
 ## Zmienne i listy
 
@@ -520,13 +520,13 @@ Ustawia [zmienną](/variables).
 **Wartość:** `variable_name:value`, na przykład `coins:100`
 
 - Tylko pierwszy znak `:` oddziela nazwę od wartości.
-- [Zmienne listowe](/variables#text-and-list-variables) pozostają listami: tablica JSON, taka jak `["a","b"]`, staje się ich wpisami; inny tekst staje się ich jedynym wpisem, a pusty tekst je opróżnia.
+- [Zmienne listowe](/variables#text-and-list-variables) pozostają listami: tablica JSON, na przykład `["a","b"]`, staje się ich elementami; inny tekst staje się jedynym elementem, a pusty tekst czyści listę.
 
 ### Usuń zmienną (zmienna FM)
 
 **Identyfikator:** `delete_variable`
 
-Całkowicie usuwa [zmienną](/variables). Pozostałe zmienne nie ulegają zmianie. Aby tylko ją opróżnić, użyj akcji [**Ustaw wartość zmiennej (zmienna FM)**](#set-variable-value-fm-variable).
+Całkowicie usuwa [zmienną](/variables). Pozostałe zmienne pozostają bez zmian. Aby tylko ją wyczyścić, użyj akcji [**Ustaw wartość zmiennej (zmienna FM)**](#set-variable-value-fm-variable).
 
 **Wartość:** nazwa zmiennej
 
@@ -534,36 +534,36 @@ Całkowicie usuwa [zmienną](/variables). Pozostałe zmienne nie ulegają zmiani
 
 **Identyfikator:** `clear_variables`
 
-Usuwa wszystkie [zmienne](/variables), tekstowe i listowe.
+Usuwa wszystkie [zmienne](/variables), zarówno tekstowe, jak i listowe.
 
 **Wartość:** brak
 
-### Dodaj do listy (zmienna FM)
+### Dodaj element do listy (zmienna FM)
 
 **Identyfikator:** `add_to_list`
 
-Dodaje wpis do [zmiennej listowej](/variables#list-actions).
+Dodaje element do [zmiennej listowej](/variables#list-actions).
 
 - **Zmienna listowa**: nazwa listy. Jeśli zmienna o tej nazwie jeszcze nie istnieje, akcja utworzy listę.
-- **Nowy wpis**: tekst wpisu.
-- **Indeks (opcjonalnie)**: miejsce dodania wpisu. Jeśli pole jest puste, wpis zostanie dodany na końcu. Kolejne wpisy zostaną przesunięte o jedno miejsce.
-- **Pomiń, jeśli wpis już znajduje się na liście**: nie dodaje wpisu, jeśli na liście jest już taki sam tekst. Opcja **Ignoruj wielkość liter** sprawia, że `Apple` i `apple` są traktowane jako takie same.
+- **Nowy element**: tekst elementu.
+- **Indeks (opcjonalnie)**: miejsce, w którym ma się znaleźć element. Pozostaw to pole puste, aby dodać go na końcu. Kolejne elementy zostaną przesunięte o jedno miejsce.
+- **Pomiń, jeśli element już znajduje się na liście**: nie dodaje elementu, jeśli lista zawiera już tekst o tej samej wartości. Opcja **Ignoruj wielkość liter** sprawia, że `Apple` i `apple` są traktowane jako takie same.
 
-### Ustaw wpis listy (zmienna FM)
+### Ustaw element listy (zmienna FM)
 
 **Identyfikator:** `set_list_entry`
 
-Zastępuje wpis pod wskazanym **Indeksem** w [zmiennej listowej](/variables#list-actions) nową **Wartością**. Nie robi nic, jeśli lista nie zawiera wpisu pod tym indeksem.
+Zastępuje element pod **Indeksem** w [zmiennej listowej](/variables#list-actions) nową **Wartością**. Nie robi nic, jeśli lista nie zawiera elementu pod tym indeksem.
 
-### Usuń z listy (zmienna FM)
+### Usuń element z listy (zmienna FM)
 
 **Identyfikator:** `remove_from_list`
 
-Usuwa wpisy ze [zmiennej listowej](/variables#list-actions). Opcja **Usuń** określa, które wpisy zostaną usunięte:
+Usuwa elementy ze [zmiennej listowej](/variables#list-actions). Opcja **Usuń** określa, które elementy zostaną usunięte:
 
-- **Wpis pod indeksem**: wpis o wskazanym indeksie.
-- **Pierwsze dopasowanie**: pierwszy wpis dokładnie zgodny z **Wartością do usunięcia**.
-- **Wszystkie dopasowania**: wszystkie zgodne wpisy.
+- **Element pod indeksem**: element o podanym indeksie.
+- **Pierwsze dopasowanie**: pierwszy element, którego tekst dokładnie odpowiada **Wartości do usunięcia**.
+- **Wszystkie dopasowania**: wszystkie elementy o tej wartości.
 
 Opcja **Ignoruj wielkość liter** sprawia, że `Apple` i `apple` są traktowane jako takie same.
 
@@ -571,44 +571,47 @@ Opcja **Ignoruj wielkość liter** sprawia, że `Apple` i `apple` są traktowane
 
 **Identyfikator:** `clear_list`
 
-Usuwa wszystkie wpisy ze [zmiennej listowej](/variables#list-actions). Pusta lista pozostaje.
+Usuwa wszystkie elementy [zmiennej listowej](/variables#list-actions). Pusta lista pozostaje.
 
 ### Ustaw listę (zmienna FM)
 
 **Identyfikator:** `set_list`
 
-Zastępuje wszystkie wpisy [zmiennej listowej](/variables#list-actions). Opcja **Wpisy z** określa ich źródło:
+Zastępuje wszystkie elementy [zmiennej listowej](/variables#list-actions). Opcja **Pobierz elementy z** określa ich źródło:
 
-- **Podziel tekst**: dzieli **Tekst do podziału** w miejscach występowania **Separatora**, na przykład `,`. Pusty separator dzieli tekst w miejscach podziału wierszy. Opcja **Usuń spacje z wpisów** usuwa spacje z początku i końca wpisów, a **Pomiń puste wpisy** pomija puste wpisy.
-- **Tablica JSON**: wpisy z tablicy, takiej jak `["Diamonds","Emeralds"]`, lub z `$$other_list`, aby skopiować inną listę. Inny tekst staje się jedynym wpisem, a pusty tekst opróżnia listę.
+- **Podziel tekst**: dzieli **Tekst do podzielenia** według **Separatora**, na przykład `,`. Pusty separator dzieli tekst przy znakach nowej linii. Opcja **Usuń spacje z elementów** usuwa spacje z początku i końca, a **Pomiń puste elementy** nie dodaje pustych elementów.
+- **Tablica JSON**: używa elementów tablicy, takiej jak `["Diamonds","Emeralds"]`, albo `$$other_list`, aby skopiować inną listę. Inny tekst staje się jedynym elementem, a pusty tekst czyści listę.
 
-W oknie wyświetlany jest podgląd wpisów.
+W oknie wyświetlany jest podgląd elementów.
 
 ### Uporządkuj listę (zmienna FM)
 
 **Identyfikator:** `arrange_list`
 
-Zmienia kolejność wpisów w [zmiennej listowej](/variables#list-actions). Opcja **Kolejność**:
+Zmienia kolejność elementów [zmiennej listowej](/variables#list-actions). Dostępne opcje **Kolejności**:
 
-- **Sortuj A–Z** i **Sortuj Z–A**: sortuje alfabetycznie.
-- **Liczby, od najmniejszej** i **Liczby, od największej**: sortuje według wartości liczbowej. Wpisy, które nie są liczbami, trafiają na koniec.
-- **Odwróć kolejność**: ostatni wpis staje się pierwszym.
-- **Pomieszaj**: ustawia losową kolejność.
-- **Usuń duplikaty**: pozostawia tylko pierwszy wpis każdej wartości.
+- **Sortuj A–Z** i **Sortuj Z–A**: sortowanie alfabetyczne.
+- **Liczby, od najmniejszej** i **Liczby, od największej**: sortowanie według wartości liczbowej. Elementy, które nie są liczbami, trafiają na koniec.
+- **Odwróć kolejność**: ostatni element staje się pierwszym.
+- **Pomieszaj**: losowa kolejność.
+- **Usuń duplikaty**: pozostawia tylko pierwsze wystąpienie każdej wartości.
 
-We wszystkich akcjach list pierwszy wpis ma indeks `0`, a `-1` oznacza ostatni wpis. Nazwa listy może zawierać placeholdery, a jeśli poprzedzisz ją `$$`, akcja użyje wartości tej zmiennej jako nazwy listy. Zmienne tekstowe, które mają już wartość, pozostają bez zmian, a akcja zapisuje ostrzeżenie w dzienniku gry.
+We wszystkich akcjach dotyczących list pierwszy element ma indeks `0`, a `-1` oznacza ostatni element. Nazwa listy może zawierać symbole zastępcze, a jeśli poprzedzisz ją przez `$$`, akcja użyje wartości tej zmiennej jako nazwy listy. Zmienne tekstowe, które mają już wartość, pozostają bez zmian, a akcja zapisuje ostrzeżenie w dzienniku gry.
 
-## Sieć i połączenia
+## Sieć i internet
 
 ### Otwórz adres URL w przeglądarce
 
 **Identyfikator:** `openlink`
 
-Otwiera link w domyślnej przeglądarce bez wcześniejszego pytania.
+Otwiera stronę w domyślnej przeglądarce lub nową wiadomość w domyślnej aplikacji pocztowej, bez wcześniejszego pytania.
 
 **Wartość:** link, na przykład `https://discord.gg/example`
 
-Korzystaj tylko z zaufanych linków.
+- Linki do stron zaczynają się od `https://` lub `http://`.
+- Linki do poczty zaczynają się od `mailto:` i mogą zawierać pola `to`, `cc`, `bcc`, `subject` i `body`, na przykład `mailto:feedback@example.com?subject=Modpack%20Feedback`. `%20` oznacza spację.
+
+Używaj tylko linków, którym ufasz.
 
 ### Wyślij żądanie HTTP
 
@@ -620,22 +623,22 @@ Wysyła żądanie internetowe w tle. Odpowiedź można zapisać w dzienniku gry 
 |---|---|
 | URL | Adres HTTP lub HTTPS. |
 | Metoda | `GET`, `POST`, `PUT`, `DELETE`, `PATCH`, `HEAD` lub `OPTIONS`. |
-| Treść | Wysyłane dane. Nie jest wysyłana w przypadku `GET` i `HEAD`. |
-| Typ zawartości | Nagłówek `Content-Type` treści, na przykład `application/json`. |
+| Treść | Wysyłane dane. Nie są wysyłane przy użyciu metod `GET` i `HEAD`. |
+| Typ zawartości | Wartość nagłówka `Content-Type` treści, na przykład `application/json`. |
 | Limit czasu | Liczba sekund oczekiwania na połączenie i odpowiedź. |
 | Zapisz odpowiedź w dzienniku | Zapisuje odpowiedź w dzienniku gry. |
 | Zmienna odpowiedzi | Zapisuje odpowiedź w tej zmiennej po jej otrzymaniu. |
-| Odpowiedź w jednym wierszu | Usuwa podziały wierszy z odpowiedzi przed jej zapisaniem. |
+| Odpowiedź w jednym wierszu | Usuwa znaki nowej linii z odpowiedzi przed jej zapisaniem. |
 | Uwierzytelnianie | Brak, Basic, Bearer lub klucz API. |
 | Nagłówki | Dodatkowe nagłówki żądania. |
 
-Następna akcja nie czeka na odpowiedź. Odpowiedzi o błędach również są zapisywane w dzienniku i zmiennej. Nie umieszczaj haseł ani tokenów dostępu w akcji — każdy, kto ma dostęp do układu, może je odczytać.
+Kolejna akcja nie czeka na odpowiedź. Odpowiedzi zawierające błędy również są zapisywane w dzienniku i zmiennej. Nie umieszczaj w akcji haseł ani tokenów dostępu — każda osoba mająca dostęp do układu może je odczytać.
 
 ### Wyślij dane FM na serwer
 
 **Identyfikator:** `send_fm_data_to_server`
 
-Wysyła [dane FM](/fm-data) na serwer, który również musi mieć FancyMenu.
+Wysyła [dane FM](/fm-data) na serwer, na którym również musi być zainstalowane FancyMenu.
 
 **Wartość:** `data_identifier||data`
 
@@ -643,17 +646,17 @@ Wysyła [dane FM](/fm-data) na serwer, który również musi mieć FancyMenu.
 
 **Identyfikator:** `connect_to_remote_server`
 
-Łączy z serwerem zdalnym lub korzysta z już otwartego połączenia.
+Łączy się ze zdalnym serwerem lub używa już otwartego połączenia.
 
 **Wartość:** adres serwera, na przykład `wss://example.com/ws`
 
-Zobacz [Komunikacja z serwerem zdalnym](/remote-server-communication#url-modes), aby poznać obsługiwane adresy.
+Informacje o obsługiwanych adresach znajdziesz w sekcji [Komunikacja ze zdalnym serwerem](/remote-server-communication#url-modes).
 
-### Wyślij dane na serwer zdalny
+### Wyślij dane do serwera zdalnego
 
 **Identyfikator:** `send_data_to_remote_server`
 
-Wysyła tekst na serwer zdalny, w razie potrzeby najpierw nawiązując połączenie.
+Wysyła tekst do serwera zdalnego i w razie potrzeby najpierw nawiązuje połączenie.
 
 **Wartość:** `server_address||data`
 
@@ -663,7 +666,7 @@ Wysyła tekst na serwer zdalny, w razie potrzeby najpierw nawiązując połącze
 
 Zamyka jedno połączenie z serwerem zdalnym.
 
-**Wartość:** identyfikator żądania, zwykle `$$request_id` z nasłuchiwacza [**Po połączeniu z serwerem zdalnym**](/listeners#on-remote-server-connected)
+**Wartość:** jego identyfikator żądania, zwykle `$$request_id` z nasłuchiwacza [**Po połączeniu z serwerem zdalnym**](/listeners#on-remote-server-connected)
 
 ### Zamknij wszystkie połączenia z serwerami zdalnymi
 
@@ -675,17 +678,26 @@ Zamyka wszystkie połączenia z serwerami zdalnymi otwarte przez FancyMenu.
 
 ## Pliki
 
-### Utwórz plik w katalogu gry
+Akcje plików działają tylko wewnątrz folderu gry (folderu instancji). Ścieżki zaczynające się od `.minecraft/` używają domyślnego folderu `.minecraft`, który może być innym folderem.
+
+Aby chronić komputery graczy:
+
+- Akcje plików mogą tworzyć tylko pliki z danymi, takie jak pliki konfiguracyjne, obrazy, pliki dźwiękowe i tekstowe.
+- W folderze `mods` akcje plików mogą tylko zmieniać nazwy plików.
+- Pliki programu uruchamiającego i samej instalacji Minecrafta można odczytywać, ale nie zmieniać.
+- Dostęp do niektórych folderów programu uruchamiającego i mod loadera jest zablokowany.
+
+Gdy FancyMenu coś zablokuje, wyświetli graczowi ostrzeżenie z informacją o zablokowanej czynności i jej przyczynie.
+
+### Utwórz plik w folderze gry
 
 **Identyfikator:** `create_file_in_game_dir`
 
-Tworzy pusty plik. W razie potrzeby tworzy również brakujące foldery. Istniejący plik pozostaje bez zmian.
+Tworzy pusty plik. W razie potrzeby tworzone są również brakujące foldery. Istniejący plik pozostaje bez zmian.
 
 **Wartość:** ścieżka do pliku, na przykład `config/mymodpack/first_start.txt`
 
-Wszystkie akcje plików działają wyłącznie w folderze gry (folderze instancji). Ścieżki rozpoczynające się od `.minecraft/` wskazują domyślny folder `.minecraft`, który może być innym folderem.
-
-### Usuń plik/folder z katalogu gry
+### Usuń plik/folder z folderu gry
 
 **Identyfikator:** `delete_file_in_game_dir`
 
@@ -693,76 +705,93 @@ Usuwa plik lub folder wraz z całą jego zawartością.
 
 **Wartość:** ścieżka, na przykład `config/mymodpack/cache.txt`
 
-Jeśli ścieżka kończy się znakiem `*`, na przykład `config/downloads/*`, usuwane są wszystkie pliki bezpośrednio w tym folderze, ale sam folder i znajdujące się w nim foldery pozostają.
+Jeśli na końcu ścieżki znajduje się `*`, na przykład `config/downloads/*`, usunięte zostaną wszystkie pliki znajdujące się bezpośrednio w tym folderze, ale sam folder i zawarte w nim foldery pozostaną.
 
-### Kopiuj plik/folder w katalogu gry
+### Kopiuj plik/folder w folderze gry
 
 **Identyfikator:** `copy_file_in_game_dir`
 
 Kopiuje plik lub folder wraz z całą jego zawartością.
 
-**Wartość:** `source||destination`, na przykład `config/presets/default.json||config/mymod/settings.json`
+**Wartość:** `źródło||miejsce_docelowe`, na przykład `config/presets/default.json||config/mymod/settings.json`
 
-- Jeśli ścieżka źródłowa kończy się znakiem `*`, na przykład `config/presets/*||config/mymod/`, kopiowane są wszystkie pliki bezpośrednio w tym folderze, ale nie foldery. Ścieżka docelowa jest wtedy folderem i w razie potrzeby zostanie utworzona.
-- Istniejące pliki nie są nadpisywane: jeśli plik docelowy już istnieje, akcja kończy się niepowodzeniem.
+- Jeśli na końcu ścieżki źródłowej znajduje się `*`, na przykład `config/presets/*||config/mymod/`, kopiowane są wszystkie pliki znajdujące się bezpośrednio w tym folderze, ale nie foldery. Miejsce docelowe jest wtedy folderem i zostanie utworzone w razie potrzeby.
+- Istniejące pliki nie są nadpisywane: jeśli miejsce docelowe już istnieje, akcja kończy się niepowodzeniem.
 
-### Przenieś plik/folder w katalogu gry
+### Przenieś plik/folder w folderze gry
 
 **Identyfikator:** `move_file_in_game_dir`
 
 Przenosi plik lub folder wraz z całą jego zawartością.
 
-**Wartość:** `source||destination`
+**Wartość:** `źródło||miejsce_docelowe`
 
-Znak `*` na końcu ścieżki źródłowej działa tak samo jak w przypadku akcji [**Kopiuj plik/folder w katalogu gry**](#copy-filefolder-in-game-directory). Istniejące pliki nie są nadpisywane.
+Znak `*` na końcu ścieżki źródłowej działa tak samo jak w przypadku akcji [**Kopiuj plik/folder w folderze gry**](#copy-filefolder-in-game-directory). Istniejące pliki nie są nadpisywane.
 
-### Zmień nazwę pliku/folderu w katalogu gry
+### Zmień nazwę pliku/folderu w folderze gry
 
 **Identyfikator:** `rename_file_in_game_dir`
 
-Zmienia nazwę pliku lub folderu. Akcja kończy się niepowodzeniem, jeśli istnieje już coś o nowej nazwie.
+Zmienia nazwę pliku lub folderu. Akcja kończy się niepowodzeniem, jeśli nowa nazwa jest już zajęta.
 
-**Wartość:** `path||new_name`, na przykład `config/mymod/old_name.txt||new_name.txt`
+**Wartość:** `ścieżka||nowa_nazwa`, na przykład `config/mymod/old_name.txt||new_name.txt`
 
-### Pobierz plik do katalogu gry
+Aby wyłączyć moda, dodaj `.disabled` na końcu nazwy jego pliku:
+
+```
+mods/examplemod-1.0.jar||examplemod-1.0.jar.disabled
+```
+
+### Pobierz plik do folderu gry
 
 **Identyfikator:** `download_file_to_game_dir`
 
 Pobiera plik do folderu w tle.
 
-**Wartość:** `url||target_folder`, na przykład `https://example.com/pack.zip||downloads`
+**Wartość:** `url||folder_docelowy`, na przykład `https://example.com/pack.zip||downloads`
 
 - Druga część to folder, a nie nazwa pliku. FancyMenu pobiera nazwę z pliku lub linku.
 - Plik o tej samej nazwie zostanie nadpisany.
-- Nasłuchiwacz [**Po pobraniu pliku za pomocą akcji**](/listeners#on-file-downloaded-via-action) jest uruchamiany po zakończeniu lub niepowodzeniu pobierania. W razie powodzenia jego zmienna `$$target_file_path` zawiera ścieżkę zapisanego pliku.
+- Nasłuchiwacz [**Po pobraniu pliku przez akcję**](/listeners#on-file-downloaded-via-action) uruchamia się po zakończeniu pobierania lub wystąpieniu błędu. W przypadku powodzenia jego zmienna `$$target_file_path` zawiera ścieżkę zapisanego pliku.
 
-### Rozpakuj plik ZIP w katalogu gry
+### Rozpakuj plik ZIP w folderze gry
 
 **Identyfikator:** `extract_zip_file_in_game_dir`
 
 Rozpakowuje plik ZIP do folderu w tle.
 
-**Wartość:** `zip_path||target_folder`, na przykład `downloads/pack.zip||resourcepacks/MyPack`
+**Wartość:** `ścieżka_do_zip||folder_docelowy`, na przykład `downloads/pack.zip||resourcepacks/MyPack`
 
-Pliki o tych samych nazwach zostaną zastąpione. Nie jest tworzony dodatkowy folder o nazwie pliku ZIP. Po zakończeniu operacji uruchamiany jest nasłuchiwacz [**Po rozpakowaniu ZIP za pomocą akcji**](/listeners#on-zip-extracted-via-action). Rozpakowuj tylko zaufane pliki ZIP.
+Pliki o tych samych nazwach zostaną zastąpione. Nie jest tworzony dodatkowy folder o nazwie takiej jak plik ZIP. Po zakończeniu uruchamia się nasłuchiwacz [**Po rozpakowaniu ZIP przez akcję**](/listeners#on-zip-extracted-via-action). Rozpakowuj tylko pliki ZIP, którym ufasz.
 
-### Otwórz plik/folder w katalogu gry
+### Otwórz plik/folder w folderze gry
 
 **Identyfikator:** `open_file_folder_in_game_dir`
 
-Otwiera plik lub folder za pomocą przypisanego do niego programu systemowego.
+Otwiera folder w menedżerze plików lub plik za pomocą programu, z którego system domyślnie korzysta dla danego typu pliku.
 
 **Wartość:** ścieżka, na przykład `screenshots`
 
-### Zapisz tekst w pliku w katalogu gry
+Otwierane są foldery i pliki następujących typów:
+
+| Typ | Rozszerzenia plików |
+|---|---|
+| Obrazy | `png`, `apng`, `jpg`, `jpeg`, `jpe`, `jfif`, `gif`, `bmp`, `webp`, `tif`, `tiff`, `ico`, `avif`, `heic`, `heif`, `tga` |
+| Dźwięk | `mp3`, `ogg`, `oga`, `opus`, `wav`, `flac`, `m4a`, `aac`, `aif`, `aiff`, `mid`, `midi` |
+| Wideo | `mp4`, `m4v`, `webm`, `mkv`, `mov`, `avi`, `ogv`, `mpg`, `mpeg` |
+| Tekst i konfiguracja | `txt`, `log`, `json`, `json5`, `jsonc`, `md`, `toml`, `yml`, `yaml`, `properties`, `cfg`, `conf`, `ini`, `mcmeta`, `lang`, `snbt`, `mcfunction`, `fsh`, `vsh`, `glsl` |
+
+Przez 10 sekund po otwarciu pliku akcje plików nie mogą zmieniać, przenosić ani usuwać otwartego pliku ani folderów, w których się znajduje.
+
+### Zapisz tekst w pliku w folderze gry
 
 **Identyfikator:** `write_file_in_game_dir`
 
 Zapisuje tekst w pliku. W razie potrzeby plik i jego foldery zostaną utworzone.
 
-**Wartość:** `path|||text|||append`, na przykład `config/mymodpack/log.txt|||Dołączono do serwera\n|||true`
+**Wartość:** `ścieżka|||tekst|||append`, na przykład `config/mymodpack/log.txt|||Dołączono do serwera\n|||true`
 
-`\n` rozpoczyna nowy wiersz. Jeśli `append` ma wartość `true`, tekst zostanie dodany na końcu pliku. Jeśli ma wartość `false`, zastąpi jego zawartość.
+`\n` rozpoczyna nowy wiersz. Jeśli `append` ma wartość `true`, tekst zostaje dodany na końcu pliku; jeśli `false`, zastępuje jego zawartość.
 
 ### Wybierz plik z systemu
 
@@ -770,13 +799,13 @@ Zapisuje tekst w pliku. W razie potrzeby plik i jego foldery zostaną utworzone.
 
 Otwiera systemowe okno wyboru pliku i kopiuje wybrany plik do folderu gry.
 
-**Wartość:** `target_path|||filter_name|||extensions|||overwrite`, na przykład `config/fancymenu/assets/background.png|||Images|||png;jpg|||true`
+**Wartość:** `ścieżka_docelowa|||nazwa_filtra|||rozszerzenia|||nadpisz`, na przykład `config/fancymenu/assets/background.png|||Images|||png;jpg|||true`
 
 - `target_path` to pełna ścieżka kopii wraz z nazwą pliku.
-- Rozszerzenia oddziel średnikiem `;` lub przecinkiem `,`. Jeśli nie podano rozszerzeń, można wybrać wszystkie pliki.
+- Rozszerzenia oddziel średnikiem `;` lub przecinkiem `,`. Jeśli ich nie podasz, można wybrać dowolny plik.
 - Jeśli `overwrite` ma wartość `false`, akcja kończy się niepowodzeniem, gdy plik już istnieje.
 
-Nasłuchiwacz [**Po wybraniu pliku**](/listeners#on-file-selected) jest uruchamiany po skopiowaniu pliku, anulowaniu wyboru lub wystąpieniu błędu.
+Nasłuchiwacz [**Po wybraniu pliku**](/listeners#on-file-selected) uruchamia się po skopiowaniu pliku, anulowaniu wyboru lub wystąpieniu błędu.
 
 ## Gra i FancyMenu
 
@@ -792,17 +821,17 @@ Zamyka grę.
 
 **Identyfikator:** `edit_minecraft_option`
 
-Zmienia opcję Minecrafta, na przykład odległość renderowania lub skalę interfejsu.
+Zmienia opcję Minecrafta, na przykład zasięg renderowania lub skalę GUI.
 
 **Wartość:** `option_name:value`, na przykład `renderDistance:12`
 
 Nazwy opcji znajdziesz w sekcji [Opcje Minecrafta](/minecraft-options).
 
-### Naśladuj klawisz
+### Naśladuj przypisanie klawisza
 
 **Identyfikator:** `mimic_keybind`
 
-Naciska przypisany klawisz Minecrafta, na przykład skoku lub skradania, i może przytrzymać go wciśniętego.
+Naciska przypisany klawisz Minecrafta, na przykład skoku lub skradania, i może go przytrzymać.
 
 **Wartość:** `keybind|||hold|||duration_ms`, na przykład `key.jump|||false|||1000`
 
@@ -810,7 +839,7 @@ Naciska przypisany klawisz Minecrafta, na przykład skoku lub skradania, i może
 |---|---|
 | `keybind` | Identyfikator przypisanego klawisza, na przykład `key.jump` lub `key.sneak`. |
 | `hold` | `true` przytrzymuje klawisz, `false` naciska go raz. |
-| `duration_ms` | Czas przytrzymania klawisza w milisekundach. Wartość domyślna to `1000`. |
+| `duration_ms` | Czas przytrzymania klawisza w milisekundach. Domyślnie `1000`. |
 
 ### Zarządzaj paczką zasobów
 
@@ -818,17 +847,17 @@ Naciska przypisany klawisz Minecrafta, na przykład skoku lub skradania, i może
 
 Włącza lub wyłącza paczkę zasobów. Skonfiguruj akcję w osobnym oknie:
 
-- **Docelowa paczka zasobów**: nazwa paczki wyświetlana na ekranie Paczek zasobów. Wielkość liter nie ma znaczenia.
-- **Tryb akcji**: **Włącz**, **Wyłącz** lub **Przełącz**.
-- **Przeładuj zasoby**: od razu przeładowuje paczki zasobów po zmianie. Wyłącz tę opcję, aby przeładować je później, na przykład za pomocą akcji [**Przeładuj paczki zasobów**](#reload-resource-packs).
+- **Docelowa paczka zasobów**: nazwa paczki widoczna na ekranie Paczek zasobów. Wielkość liter nie ma znaczenia.
+- **Tryb działania**: **Włącz**, **Wyłącz** lub **Przełącz**.
+- **Przeładuj zasoby**: ponownie wczytuje paczki zasobów zaraz po zmianie. Wyłącz tę opcję, aby zrobić to później, na przykład za pomocą akcji [**Przeładuj paczki zasobów**](#reload-resource-packs).
 
-Nie można wyłączyć paczek wymaganych przez grę.
+Nie można wyłączać paczek wymaganych przez grę.
 
 ### Przeładuj paczki zasobów
 
 **Identyfikator:** `reload_resource_packs`
 
-Przeładowuje paczki zasobów, tak jak skrót `F3 + T`. Przez pięć sekund po przeładowaniu akcja nic nie robi, aby zapobiec wielokrotnemu uruchamianiu.
+Ponownie wczytuje paczki zasobów, tak jak skrót `F3 + T`. Przez pięć sekund po przeładowaniu akcja nic nie robi, aby nie można było uruchamiać jej wielokrotnie.
 
 **Wartość:** brak
 
@@ -836,12 +865,12 @@ Przeładowuje paczki zasobów, tak jak skrót `F3 + T`. Przez pięć sekund po p
 
 **Identyfikator:** `reloadmenu`
 
-Przeładowuje układy, [niestandardowe interfejsy](/custom-guis), [panoramy](/panoramas), [pokazy slajdów](/slideshows), ustawienia i pliki FancyMenu. Paczki zasobów nie są przeładowywane.
+Ponownie wczytuje układy, [niestandardowe GUI](/custom-guis), [panoramy](/panoramas), [pokazy slajdów](/slideshows), ustawienia i pliki FancyMenu. Paczki zasobów nie są przeładowywane.
 
 **Wartość:** brak
 
 > [!WARNING]
-> Przeładowanie zajmuje chwilę. Używaj tej akcji na przycisku, nigdy w [liczniku](/elements#ticker) ani [nasłuchiwaczu](/listeners), które są często uruchamiane.
+> Ponowne wczytywanie zajmuje chwilę. Używaj tej akcji na przycisku, nigdy w elemencie [Tykać](/elements#ticker) ani [nasłuchiwaczu](/listeners), który często się uruchamia.
 
 ### Uruchom harmonogram
 
@@ -859,7 +888,7 @@ Zatrzymuje [harmonogram](/schedulers).
 
 **Wartość:** identyfikator harmonogramu
 
-### Kopiuj tekst do schowka
+### Skopiuj tekst do schowka
 
 **Identyfikator:** `copytoclipboard`
 
@@ -867,7 +896,7 @@ Kopiuje tekst do schowka.
 
 **Wartość:** tekst, na przykład `play.example.net`
 
-### Zapisz w dzienniku gry
+### Wypisz w dzienniku gry
 
 **Identyfikator:** `print_to_log`
 
