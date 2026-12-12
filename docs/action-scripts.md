@@ -601,9 +601,12 @@ In all list actions, the first entry has index `0` and `-1` is the last one. The
 
 **Identifier:** `openlink`
 
-Opens a link in the default browser, without asking first.
+Opens a website in the default browser, or a new email in the default email app, without asking first.
 
 **Value:** the link, like `https://discord.gg/example`
+
+- Website links start with `https://` or `http://`.
+- Email links start with `mailto:` and can fill in `to`, `cc`, `bcc`, `subject` and `body`, like `mailto:feedback@example.com?subject=Modpack%20Feedback`. `%20` is a space.
 
 Only use links you trust.
 
@@ -672,6 +675,17 @@ Closes every remote server connection FancyMenu opened.
 
 ## Files
 
+File actions only work inside the game folder (instance folder). Paths that start with `.minecraft/` use the default `.minecraft` folder instead, which can be a different folder.
+
+To keep players' computers safe:
+
+- File actions only create data files, like configs, images, audio and text files.
+- In the `mods` folder, file actions only rename files.
+- Files of the launcher and of the Minecraft installation itself can get read, but not changed.
+- A few folders of the launcher and the mod loader are off-limits.
+
+When FancyMenu blocks something, it shows the player a warning with what got blocked and why.
+
 ### Create File in Game Directory
 
 **Identifier:** `create_file_in_game_dir`
@@ -679,8 +693,6 @@ Closes every remote server connection FancyMenu opened.
 Creates an empty file. Missing folders get created too. An existing file stays as it is.
 
 **Value:** the file's path, like `config/mymodpack/first_start.txt`
-
-All file actions only work inside the game folder (instance folder). Paths that start with `.minecraft/` use the default `.minecraft` folder instead, which can be a different folder.
 
 ### Delete File/Folder in Game Directory
 
@@ -721,6 +733,12 @@ Renames a file or folder. Fails when something with the new name already exists.
 
 **Value:** `path||new_name`, like `config/mymod/old_name.txt||new_name.txt`
 
+To turn a mod off, add `.disabled` to the end of its file name:
+
+```
+mods/examplemod-1.0.jar||examplemod-1.0.jar.disabled
+```
+
 ### Download File to Game Directory
 
 **Identifier:** `download_file_to_game_dir`
@@ -747,9 +765,20 @@ Files with the same names get replaced, and no extra folder named like the ZIP g
 
 **Identifier:** `open_file_folder_in_game_dir`
 
-Opens a file or folder with the program the system uses for it.
+Opens a folder in the file manager, or a file with the program the system uses for it.
 
 **Value:** the path, like `screenshots`
+
+It opens folders and these file types:
+
+| Type | File endings |
+|---|---|
+| Images | `png`, `apng`, `jpg`, `jpeg`, `jpe`, `jfif`, `gif`, `bmp`, `webp`, `tif`, `tiff`, `ico`, `avif`, `heic`, `heif`, `tga` |
+| Audio | `mp3`, `ogg`, `oga`, `opus`, `wav`, `flac`, `m4a`, `aac`, `aif`, `aiff`, `mid`, `midi` |
+| Video | `mp4`, `m4v`, `webm`, `mkv`, `mov`, `avi`, `ogv`, `mpg`, `mpeg` |
+| Text and configs | `txt`, `log`, `json`, `json5`, `jsonc`, `md`, `toml`, `yml`, `yaml`, `properties`, `cfg`, `conf`, `ini`, `mcmeta`, `lang`, `snbt`, `mcfunction`, `fsh`, `vsh`, `glsl` |
+
+For 10 seconds after opening, file actions can't change, move or delete what got opened, or the folders it's in.
 
 ### Write File in Game Directory
 

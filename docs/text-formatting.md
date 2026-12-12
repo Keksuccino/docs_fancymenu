@@ -200,6 +200,8 @@ Wrap the text in `[ ]` and put the link behind it in `( )`:
 [Visit our website](https://example.com)
 ```
 
+Links open websites (`https://` or `http://`) and new emails (`mailto:`), like the [**Open URL in Browser**](/action-scripts#open-url-in-browser) action.
+
 Links can contain round brackets, like `https://en.wikipedia.org/wiki/Minecraft_(video_game)`. To show square brackets in the link text, put a `\` in front of them: `[Click \[here\]](https://example.com)`.
 
 ## Click and Hover Events
