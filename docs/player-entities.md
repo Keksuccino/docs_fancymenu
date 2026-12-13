@@ -12,6 +12,9 @@ The Player Entity element shows a player in 3D, like the player's own character 
 > [!IMPORTANT]
 > On Minecraft 1.20.1 and newer, Player Entities need the mod Fancy Entity Renderer ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/fancy-entity-renderer), [Modrinth](https://modrinth.com/mod/fancy-entity-renderer)). Without it, they show a red box. When there's no build of it for your Minecraft version yet, Player Entities can't show there.
 
+> [!IMPORTANT]
+> Player Entities do **not** work in **Drippy Loading Screen**, since FER isn’t ready yet at that point. You can’t use that element in the loading screen.
+
 # Adding a Player Entity
 
 Right-click the editor background and click **New Element -> Player Entity**. Drag its handles to change its size. The size of the player follows the height of the element.
