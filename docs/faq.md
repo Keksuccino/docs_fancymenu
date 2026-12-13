@@ -173,3 +173,7 @@ SpiffyHUD will also not help here by the way, because it is for editing the HUD 
 ### I combined another UI-design-altering mod with FancyMenu and they don’t work together.
 
 This is normal. You can’t combine multiple mods that all try to override parts of Minecraft's GUI. Mods that do the same as FancyMenu (menu customization), mods that give the UI a new look (like mods that modernize the UI or copy other UI styles like from Minecraft Bedrock), and similar mods like that do NOT work with FancyMenu and you can’t combine them. You need to choose between FancyMenu and the other mod, since both isn’t possible. This is not an issue on FancyMenu's or the other mod's side, it is just a general limitation.
+
+### I use the Modrinth launcher with their Sandboxing feature enabled and it breaks file access and other things in FancyMenu.
+
+This is expected. FancyMenu is a complex mod that is very difficult, or even impossible, to have working correctly when inside a sandbox. This is not a bug in FancyMenu, it is just an expected problem when sandboxing it. The recommended workaround is to disable sandboxing if possible, or otherwise use a different launcher.
