@@ -177,3 +177,7 @@ This is normal. You can’t combine multiple mods that all try to override parts
 ### I use the Modrinth launcher with their Sandboxing feature enabled and it breaks file access and other things in FancyMenu.
 
 This is expected. FancyMenu is a complex mod that is very difficult, or even impossible, to have working correctly when inside a sandbox. This is not a bug in FancyMenu, it is just an expected problem when sandboxing it. The recommended workaround is to disable sandboxing if possible, or otherwise use a different launcher.
+
+### I made my logo or other UI parts be part of the menu background or an overlay texture with multiple things in it, and now I have issues when changing the window size.
+
+Do not make logos or other image-based UI elements part of the menu background, and not not make overlay textures that contain multiple of those elements. You will have struggle with dynamic element positioning when changing the window size when doing that. Normally FancyMenu dynamically adjusts element positions for different window sizes based on their anchors, but it can’t do that when everything is part of one big texture. Make every part of it a separate/standalone texture and add it via an Image element.
